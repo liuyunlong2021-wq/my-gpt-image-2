@@ -14,7 +14,7 @@
     "imageUrls": [
       "https://customer-qs6wnyfuv0gcybzj.cloudflarestream.com/0b7ecd10a9fc05aceaca76e28b6ad745/thumbnails/thumbnail.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2033111579575591089",
@@ -31,7 +31,7 @@
     "imageUrls": [
       "https://customer-qs6wnyfuv0gcybzj.cloudflarestream.com/ac101ba6d5d08e60f1cd233a1669aa96/thumbnails/thumbnail.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2033124612234686633",
@@ -48,7 +48,483 @@
     "imageUrls": [
       "https://customer-qs6wnyfuv0gcybzj.cloudflarestream.com/1bd15fb0c9ad9da6113bbbac69e4259a/thumbnails/thumbnail.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2123825272348889247",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Liquid Gold Heart Video Prompt",
+    "prompt": "An enormous glass observatory perched on a northern mountain peak, at dusk waiting for the northern sky. Fresh fallen snow with hundreds of glowing colorful butterflies gathering around its dome...",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2123825252799250432/img/bsUrU5rA4nd5TGcx.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@lighthouse42f",
+    "authorUrl": "https://x.com/lighthouse42f",
+    "sourceUrl": "https://x.com/lighthouse42f/status/2123825272348889247",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2123825252799250432/img/bsUrU5rA4nd5TGcx.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2123789657842328011",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Biomechanical Muse Cathedral",
+    "prompt": "VIDEO: A continuous macro orbit under a cool, moody spotlight. Thin threads of reflective liquid gold slide across black glass and converge at the center. They weave upward into a smooth, sculptural heart, polished like fine gold jewelry rather than a biological organ. The heart pulses gently, each beat sending a luminous ripple across its mirror surface, while a fine gold chain flows outward onto the glass. Fade to black. Hypnotic liquid-metal craftsmanship. AUDIO: Fine metallic trickles, soft heartbeat pulses, a liquid folding sound and precise clock ticks. Minimal ambient electronica with celesta-like notes and a deep pulse that transitions into ticking. No vocals. Fade sound during the final two seconds.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2123411321806802944/img/wXhtRpb88snVeYkZ.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@RockGrokAI",
+    "authorUrl": "https://x.com/RockGrokAI",
+    "sourceUrl": "https://x.com/RockGrokAI/status/2123789657842328011",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2123411321806802944/img/wXhtRpb88snVeYkZ.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2123575803376259559",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "BMW M50 Lucia Drive Video",
+    "prompt": "Wide cinematic render of a dancer arching gracefully backward at the center of a vast cathedral built from biomechanical ribs, vertebrae columns and towering pipe organs, wearing a sculpted black bodysuit of ribbed plating, one arm reaching upward. A single shaft of amber light cuts through the darkness and lands on her. Monochrome obsidian and gunmetal, wet sheen, atmospheric haze, dark surrealism, airbrushed, photorealistic 3D render.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2123423555601743872/img/1B6IIBzQhRi6lI5Z.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@RockGrokAI",
+    "authorUrl": "https://x.com/RockGrokAI",
+    "sourceUrl": "https://x.com/RockGrokAI/status/2123575803376259559",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2123423555601743872/img/1B6IIBzQhRi6lI5Z.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2123306479797330326",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Fantasy Sorceress Video Prompt",
+    "prompt": "BMW M50 competition with Lucia driving through the hood listening to loud anthony santos music and a Dominican flag on the hood of the car",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2123306455491022848/img/nenoTAnFbPU9D6P_.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@ViceCityClipsX",
+    "authorUrl": "https://x.com/ViceCityClipsX",
+    "sourceUrl": "https://x.com/ViceCityClipsX/status/2123306479797330326",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2123306455491022848/img/nenoTAnFbPU9D6P_.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2123303256768352580",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Cinematic Afternoon Scene with Cat and Dove",
+    "prompt": "A female sorceress with long flowing black hair and shining silver wings, wearing a dress with a three-color gradient of mediumpurple, mediumslateblue, and slateblue. A round energy glowing green floats in one hand. Aspect ratio 9:16. Please no text 🪽🟢",
+    "thumbnail": "https://cms-assets.youmind.com/media/1795159952790_m9jmw4_HXd8Fr9bsAAGfP3.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@hanagekkou",
+    "authorUrl": "https://x.com/hanagekkou",
+    "sourceUrl": "https://x.com/hanagekkou/status/2123303256768352580",
+    "imageUrls": [
+      "https://cms-assets.youmind.com/media/1795159952790_m9jmw4_HXd8Fr9bsAAGfP3.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2123257455878754415",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Grok Imagine Fashion Show Scene Expansion",
+    "prompt": "A 12-second cinematic live-action video. A peaceful afternoon moment of a woman sitting cross-legged on a wooden chair by a window with sunlight filtering through trees. Throughout the video, maintain complete visual and positional consistency of the woman's features, her black hair tied up with a white ribbon, light blue sheer shirt, white easy pants, a white dove on her left shoulder, and a white kitten sleeping on her lap.\n\n[0s-4s: Scene 1 (Medium Shot @Image1)]\nStart based on @Image1. The woman remains in a cross-legged position on the chair,\n1. Slowly brings a mug held in both hands to her mouth, takes a sip of warm drink, and sighs in relief.\n2. Then looks down at the white kitten curled up sleeping on her lap, gazing at it affectionately and smiling gently.\nThe white dove on her left shoulder tilts its head slightly, and the lace curtains sway faintly in the breeze.\n\n[4s-8s: Scene 2 (Close-up @Image2)]\nThe camera smoothly zooms in, switching to a bust shot from @Image2. She maintains her cross-legged posture,\n1. Squints her eyes and takes a deep breath as if checking the steam and aroma rising from the mug.\n2. Then slowly turns her head towards the white dove on her left shoulder, smiling as if speaking to it gently.\nThe greenery outside the window blurs softly, and gentle natural afternoon light illuminates her profile and hair.\n\n[8s-12s: Scene 3 (Medium Shot @Image3)]\nThe camera smoothly pulls back again, returning to a medium shot from @Image3. Still cross-legged,\n1. She holds the mug with both hands against her chest, returns her gaze to the front camera, tilts her head softly, and strikes a pose.\n2. At the very end (11s-12s), she winks her right eye playfully and cutely, keeping the smile until fade out.\n\n[Visual Style & Audio]\nNatural movement that feels like slow motion, where time passes slowly and smoothly. Soft texture with a film-like quality and warm natural light. BGM is a calm and comfortable instrumental piece played by acoustic guitar and soft piano, perfect for a leisurely afternoon tea time.",
+    "thumbnail": "https://cms-assets.youmind.com/media/1795073925607_dw83yc_HXZzsQiboAAJLbC.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@HaluAIArt",
+    "authorUrl": "https://x.com/HaluAIArt",
+    "sourceUrl": "https://x.com/HaluAIArt/status/2123257455878754415",
+    "imageUrls": [
+      "https://cms-assets.youmind.com/media/1795073925607_dw83yc_HXZzsQiboAAJLbC.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122951597483589966",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Tesla Optimus Robots Times Square",
+    "prompt": "Using the first image as the base equality fashion adoption show scene with Charlize Theron, Michelle Obama holding baby Donald Trump Jr, Donald Trump and Melania, expand the group: accurately add Paris Hilton from the second image standing next to C...",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122951565917216769/img/_vFnfIx4TCJAzp55.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@aaoomaxi",
+    "authorUrl": "https://x.com/aaoomaxi",
+    "sourceUrl": "https://x.com/aaoomaxi/status/2122951597483589966",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122951565917216769/img/_vFnfIx4TCJAzp55.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122930521269526583",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Grok Imagine Prompt for Economist Cover Animation",
+    "prompt": "Tesla Optimus army robots marching through Times Square marching in the city!\nSolution to New Yorks Police Force. \nAnti-Terrorist Robo Force🇺🇸",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122930461525606400/img/IjNg6AnsBjdUuFoR.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@SherryBossMama",
+    "authorUrl": "https://x.com/SherryBossMama",
+    "sourceUrl": "https://x.com/SherryBossMama/status/2122930521269526583",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122930461525606400/img/IjNg6AnsBjdUuFoR.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122876989698875451",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Panda and Polar Bear Celestial Music",
+    "prompt": "Let's bring this image to life with the recent reports about the new cover of The Economist.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122874678393925632/img/nFP2ZyZHkAioAgb4.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@GCSantiniX",
+    "authorUrl": "https://x.com/GCSantiniX",
+    "sourceUrl": "https://x.com/GCSantiniX/status/2122876989698875451",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122874678393925632/img/nFP2ZyZHkAioAgb4.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122876464718897609",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Orbiting Data Center Habitats Video",
+    "prompt": "have the panda cub and an polar bear cub play their instruments and have celestial spirals. Make your own option",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122876434389827585/img/OoWVbVn958H2bfzq.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@lighthouse42f",
+    "authorUrl": "https://x.com/lighthouse42f",
+    "sourceUrl": "https://x.com/lighthouse42f/status/2122876464718897609",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122876434389827585/img/OoWVbVn958H2bfzq.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122861994206441622",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Grok Imagine Lounge Pants Tower Window Scene",
+    "prompt": "Living habitats connected to Data centers, orbiting earth\nWhen Data Centers become Home, the life expectancy of one job, protect the Data,",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122861868771577856/img/EJf1SfT9YzjhEzWx.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@TLouisevsughan",
+    "authorUrl": "https://x.com/TLouisevsughan",
+    "sourceUrl": "https://x.com/TLouisevsughan/status/2122861994206441622",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122861868771577856/img/EJf1SfT9YzjhEzWx.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122833828658180547",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Cyberpunk Town and Future City Video Prompt",
+    "prompt": "She wearing lounge pants walking to her high tower window, add a rose bush by window. Make rug brighter matching roses....",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122833801365569536/img/i2W4W7Dc5aYjx_ox.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@MelodyM662010",
+    "authorUrl": "https://x.com/MelodyM662010",
+    "sourceUrl": "https://x.com/MelodyM662010/status/2122833828658180547",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122833801365569536/img/i2W4W7Dc5aYjx_ox.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122815472446185554",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Stop Motion Panda Christmas Elf",
+    "prompt": "A world fusing a Japanese downtown area with a future city (megastructure), cyberpunk style.\n\nTransportation infrastructure is divided.\nThe downtown zone has old trams with tires running on the ground/roads.\nThe future city part uses tube-shaped connecting networks, inside which tireless personal cars move.\nIn a corner of the downtown area, there is a single red torii gate, surrounded by lush trees.\n\nThe video is a long take, uncut.\nCamera work is like a flying bird (do not show the bird itself).\n\n*Note: Personal cars flowing in the tube transport network are one per tube, same...",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122815120938295296/img/udqXNLnUA6Bty2n9.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@ziro1005",
+    "authorUrl": "https://x.com/ziro1005",
+    "sourceUrl": "https://x.com/ziro1005/status/2122815472446185554",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122815120938295296/img/udqXNLnUA6Bty2n9.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122774319164252365",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Elf Girl Cosplay Miko Video",
+    "prompt": "A detailed, high-quality stop-motion animation style scene featuring a felt-textured Panda dressed as a Christmas elf. The Panda is the central subject, wearing a green felt tunic with white fur trim, a black b...",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122774303058063360/img/5myr2nsYECOkjdcX.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@lighthouse42f",
+    "authorUrl": "https://x.com/lighthouse42f",
+    "sourceUrl": "https://x.com/lighthouse42f/status/2122774319164252365",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122774303058063360/img/5myr2nsYECOkjdcX.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122547779700453578",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Animate reference image speaking",
+    "prompt": "A 15-second, 4-scene cinematic video featuring a silver-haired elf-eared woman appearing in @Image1, @Image2, and @Image3. Throughout all scenes, consistently maintain the character's face, silver half-up hairstyle, elf ears, white and crimson Chinese fantasy-style halter-neck outfit, and haori with long white sleeves falling off the shoulders. Background is an autumn garden with golden maple leaves and fallen leaves, white railings, and streetlights. BGM is a soft piece with warm acoustic guitar and calm acoustic piano.\n\n[0:00-0:04] Based on @Image1, move the upper body elegantly into two poses. First half: spread both arms lightly, swaying the white sleeves and tilting the head. Second half: change to a glamorous pose with the right hand placed near the chest and the left hand lightly holding the skirt.\n[0:04-0:08] Switch to a looking-back angle based on @Image2. First half: adjust the white sleeve while looking over the shoulder. Second half: turn the upper body significantly, place the left hand near the chin, and tilt the head slightly.\n[0:08-0:12] Switch to a medium shot based on @Image3. First half: stand firmly with both hands lightly crossed in front of the chest. Second half: lean the upper body slightly forward, place one hand on the cheek, and smile adorably.\n[0:12-0:15] Smoothly zoom in from @Image3 to a close-up of the face. Strike a decisive pose with fingertips near the mouth, and finally wink charmingly with one eye (right eye).",
+    "thumbnail": "https://cms-assets.youmind.com/media/1794900986878_8n6rp1_HXTLj-LaUAAhCxE.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@HaluAIArt",
+    "authorUrl": "https://x.com/HaluAIArt",
+    "sourceUrl": "https://x.com/HaluAIArt/status/2122547779700453578",
+    "imageUrls": [
+      "https://cms-assets.youmind.com/media/1794900986878_8n6rp1_HXTLj-LaUAAhCxE.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122483520127791271",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Stained Glass Butterfly Video Prompt",
+    "prompt": "Imagine @Image1 alive and speaking about its purpose , name and where are they located right now",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122483488360144896/img/iXm9s9KjsBtlULr1.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@SuperGeekCRC",
+    "authorUrl": "https://x.com/SuperGeekCRC",
+    "sourceUrl": "https://x.com/SuperGeekCRC/status/2122483520127791271",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122483488360144896/img/iXm9s9KjsBtlULr1.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122476581302174066",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Polar Bear and Panda Sledding",
+    "prompt": "A beautiful butterfly with luminous stained-glass wings resting on a sunlit garden stone, casting colorful patterns of light. Traditional stained-glass art with jewel-toned glass and intricate leaded outlines. Viewed from a slightly different angle w...",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122476560259362816/img/GaSCT9gcVPjSvzgA.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@lighthouse42f",
+    "authorUrl": "https://x.com/lighthouse42f",
+    "sourceUrl": "https://x.com/lighthouse42f/status/2122476581302174066",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122476560259362816/img/GaSCT9gcVPjSvzgA.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122449690990092770",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Baby Panda Space Rocket Ride",
+    "prompt": "🐻‍❄️🐧 polar bear cub and baby panda 🛷 sledding down a snowy hill ❄️ sparkling snow 🥳 joyful 🎻 symphonic ✨ realistic 8K cinematic vertical 9:16 Thank you Jason",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122449676893081601/img/7PyZMKDcYeElFglU.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@lighthouse42f",
+    "authorUrl": "https://x.com/lighthouse42f",
+    "sourceUrl": "https://x.com/lighthouse42f/status/2122449690990092770",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122449676893081601/img/7PyZMKDcYeElFglU.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122445820595454193",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Professional Product Portrait Enhancement",
+    "prompt": "🐼🚀 baby panda 🪐 riding a rocket through space 🌠 shooting stars 💎 iridescent 😆 excited 🎸 rock guitar ✨ realistic 8K cinematic vertical 9:16",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122445806427119616/img/xvQyyZjkfLkJRI4A.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@lighthouse42f",
+    "authorUrl": "https://x.com/lighthouse42f",
+    "sourceUrl": "https://x.com/lighthouse42f/status/2122445820595454193",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122445806427119616/img/xvQyyZjkfLkJRI4A.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122331990460698997",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Collage Video Generation Instruction",
+    "prompt": "Dramatically improve this photo into a polished, professional-quality product portrait while keeping the exact same hand, same grip, same trading card, same plastic case, same pose, and same location. Re-light the subject with flattering soft directi...",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122331973108600832/img/y498O708CXJywy3Q.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@lstrew",
+    "authorUrl": "https://x.com/lstrew",
+    "sourceUrl": "https://x.com/lstrew/status/2122331990460698997",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122331973108600832/img/y498O708CXJywy3Q.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122288719965077680",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Grok Imagine Dragon Dew Prompt",
+    "prompt": "I have a collage with two photos and I only want the bottom photo turned into a video. The top photo should stay a still image.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122288702588174336/img/iIe_bK_KN-WFMdSQ.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@Johanfriesen",
+    "authorUrl": "https://x.com/Johanfriesen",
+    "sourceUrl": "https://x.com/Johanfriesen/status/2122288719965077680",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122288702588174336/img/iIe_bK_KN-WFMdSQ.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122193351017648184",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Grok Imagine Video Prompt: Astro Lifting Weights",
+    "prompt": "Dragons sleeping in field up flowers wakes up and shakes off the dew dew drops refract early morning sunlight into many colors and hues",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122193276073873408/img/B_PLpnoh1ScMflKQ.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@HawkinsonLindy",
+    "authorUrl": "https://x.com/HawkinsonLindy",
+    "sourceUrl": "https://x.com/HawkinsonLindy/status/2122193351017648184",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122193276073873408/img/B_PLpnoh1ScMflKQ.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122192907394482189",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Sci-Fi Rocket Cockpit Zero-G Shot",
+    "prompt": "Have Astro lifting weights in the gym, only a few women running on a treadmill behind him. He is saying \"no pain, no gain. Happy Sunday friends!...",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122192892005412864/img/I_-7rG5jBKWPwSX8.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@_Astro_Maniac_",
+    "authorUrl": "https://x.com/_Astro_Maniac_",
+    "sourceUrl": "https://x.com/_Astro_Maniac_/status/2122192907394482189",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122192892005412864/img/I_-7rG5jBKWPwSX8.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122185137911980311",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Grok Imagine Plankton Squidward Steal",
+    "prompt": "Live-action cinematic sci-fi, 8s, 16:9, single continuous shot, no cuts, rocketship cockpit at the moment gravity cuts out, 47° diagonal field of view, camera fixed at chest height 2 meters from her at screen-left, Kodak Vision3 500T grain, silent.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122185125320658944/img/9v38FPreL-aP7uVW.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@lighthouse42f",
+    "authorUrl": "https://x.com/lighthouse42f",
+    "sourceUrl": "https://x.com/lighthouse42f/status/2122185137911980311",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122185125320658944/img/9v38FPreL-aP7uVW.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122094098790142393",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Plankton and Squidward Stealing iPads",
+    "prompt": "Plankton and Squidward steals Nintendo switch from Walmart (managers reaction that alarm goes off)",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122094031677120512/img/HpIW6nJaHNA1TOk4.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@LBergeron335488",
+    "authorUrl": "https://x.com/LBergeron335488",
+    "sourceUrl": "https://x.com/LBergeron335488/status/2122094098790142393",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122094031677120512/img/HpIW6nJaHNA1TOk4.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2122091562175975903",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Arctic Wolf Mecha Armor Video",
+    "prompt": "Plankton and Squidward steals iPad Pro x's from target (managers reaction that alarm goes off)",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2122091441845374976/img/0XHqXC-HH6k1YyZX.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@LBergeron335488",
+    "authorUrl": "https://x.com/LBergeron335488",
+    "sourceUrl": "https://x.com/LBergeron335488/status/2122091562175975903",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2122091441845374976/img/0XHqXC-HH6k1YyZX.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2121964325296578588",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Chibi Demon Slayer Armor Transformation Prompt",
+    "prompt": "Arctic Wolf Mecha Armor\nA tiny Chibi boy with white hair, a torn icy-blue wolf hood and a wooden backpack walks through a frozen mountain village. A giant holographic wolf appears behind him. Blue robotic components rush toward his body, forming heavy ice-resistant armor. A mechanical wolf-head helmet locks into position.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2121963860970057728/img/FOk6YXuCjqavz2IN.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@Aiminithoughts",
+    "authorUrl": "https://x.com/Aiminithoughts",
+    "sourceUrl": "https://x.com/Aiminithoughts/status/2121964325296578588",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2121963860970057728/img/FOk6YXuCjqavz2IN.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2121910047517114851",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Grok Imagine Prompt: Subtle Natural Motion",
+    "prompt": "Crimson Demon Slayer\nA Chibi girl with red eyes, black hair and a ragged red hood walks through a ruined futuristic battlefield. Red energy flames surround her. Hundreds of mechanical plates assemble into crimson combat armor. Two curved plasma swords emerge from her arms. Her helmet forms with glowing red horns.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2121909975442472960/img/NfutRYiinJpLgGzZ.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@Aiminithoughts",
+    "authorUrl": "https://x.com/Aiminithoughts",
+    "sourceUrl": "https://x.com/Aiminithoughts/status/2121910047517114851",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2121909975442472960/img/NfutRYiinJpLgGzZ.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121836901409910804",
@@ -65,14 +541,14 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121836872808722432/img/L2gAQEDScChL6dmU.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121833133905772744",
     "model": "grok-imagine",
     "mediaType": "video",
     "title": "Gothic Girl Sword Dance Video Prompt",
-    "prompt": "give this dog superpowers, shoots lasers from eyes, blows up building, fights godzilla, knock over Godzilla",
+    "prompt": "Give this dog superpowers, shoots lasers from eyes, blows up building, fights Godzilla, knocks over Godzilla",
     "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2121833110413434880/img/DIJtsx_stv06t8Qf.jpg",
     "videoUrl": null,
     "category": null,
@@ -82,7 +558,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121833110413434880/img/DIJtsx_stv06t8Qf.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121807906337378544",
@@ -99,7 +575,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1794728016724_72xre1_HXIq56WaYAA1rxj.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121785767454245106",
@@ -116,7 +592,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121785747917193216/img/dB4tkcYWgpz0JZUi.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121749602592334040",
@@ -133,7 +609,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121749581834641408/img/kI-lHPsTW5UJ8H7Y.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121705435245707304",
@@ -150,7 +626,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121705423019380736/img/Nf4d9zOc-XmWmDhO.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121685939315671153",
@@ -167,7 +643,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121685923910053888/img/k0GQWvxf4bJdyDW0.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121658414543904852",
@@ -184,13 +660,13 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121658392502484992/img/JAnEyx99uAfZ0wnA.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121603615148437639",
     "model": "grok-imagine",
     "mediaType": "video",
-    "title": "Colorize 1937 Instrument Player",
+    "title": "Mechanical Butterfly Warrior Transformation",
     "prompt": "Remove head gear and replace with colorful rainbow hats. Change what he is saying to \"did you restart the system ?...",
     "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2121603598631243776/img/zsGWZbM7_wHNaRan.jpg",
     "videoUrl": null,
@@ -201,7 +677,41 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121603598631243776/img/zsGWZbM7_wHNaRan.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2121574659552412049",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Chibi Golden Lion Guardian Prompt",
+    "prompt": "Mechanical Butterfly Warrior\nA beautiful Chibi girl with pink hair, a delicate torn pink hood and butterfly-shaped decorations walks through a magical forest. Thousands of glowing robotic butterflies surround her. Their metallic wings attach to her clothing, transforming it into pink-and-silver combat armor. Two enormous mechanical butterfly wings unfold behind her.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2121574574244433920/img/cwn_PeJbQ8eyXd1T.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@Aiminithoughts",
+    "authorUrl": "https://x.com/Aiminithoughts",
+    "sourceUrl": "https://x.com/Aiminithoughts/status/2121574659552412049",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2121574574244433920/img/cwn_PeJbQ8eyXd1T.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2121554612079534348",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Colorize 1937 Instrument Player",
+    "prompt": "Golden Lion Guardian\nA little Chibi boy with golden hair, a ragged brown lion-ear hood and a wooden lantern walks through ancient ruins. Golden energy spreads across his body. Metallic lion armor assembles over his clothes. A huge robotic lion mane unfolds around his helmet, and a golden energy hammer materializes in his hands.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2121554568500617216/img/ZgQ5IzBNWe3QnzkD.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@Aiminithoughts",
+    "authorUrl": "https://x.com/Aiminithoughts",
+    "sourceUrl": "https://x.com/Aiminithoughts/status/2121554612079534348",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2121554568500617216/img/ZgQ5IzBNWe3QnzkD.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121519817299816825",
@@ -218,7 +728,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121519804955893760/img/HkE3bXCNay-U4pOd.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121433386321596728",
@@ -235,7 +745,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121433024843960320/img/Tl6uAY2CL0Pn_anW.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121390407749615940",
@@ -252,7 +762,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121390386119606272/img/V4204L_JyVhChdrd.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121344645271601208",
@@ -269,7 +779,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121344522474962944/img/ScEWNMzn_EAUqdmY.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121294280098800109",
@@ -286,7 +796,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121294223886655488/img/2z1KUOkNL2oIq_XB.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121278984411631877",
@@ -303,13 +813,13 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121277078465380353/img/BPK0X4YJOfxScOrr.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121261462983192595",
     "model": "grok-imagine",
     "mediaType": "video",
-    "title": "Dark Knight Transformation Prompt",
+    "title": "Mars Birthday Cake Video",
     "prompt": "Blue Cyber Angel\nA beautiful Chibi girl with short black hair, a white lace hood and oversized rabbit ears stands in a futuristic garden. A blue holographic circle appears beneath her feet. Robotic feathers assemble around her body, transforming her outfit into white-and-blue angelic combat armor. Six luminous mechanical wings open behind her.\n\nVideo disclaimer: \nFictional AI-generated sci-fi characters and imaginary futuristic armor transformations. Created for entertainment purposes only.",
     "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2121259074704822273/img/YiN7xj3oZCZGV22C.jpg",
     "videoUrl": null,
@@ -320,7 +830,24 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121259074704822273/img/YiN7xj3oZCZGV22C.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2121258069321789716",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Dark Knight Transformation Prompt",
+    "prompt": "Happy birthday, @dvorahfr ! 🎂🚀\n\nElon brought the cake. Grok Imagine took us to Mars.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2121257454625251328/img/aRfWU2v01Pq1KX-o.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@thesimaximalist",
+    "authorUrl": "https://x.com/thesimaximalist",
+    "sourceUrl": "https://x.com/thesimaximalist/status/2121258069321789716",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2121257454625251328/img/aRfWU2v01Pq1KX-o.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121240595507347962",
@@ -337,7 +864,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121240438548135936/img/ucUSiDCIc85c2Gh4.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121204732568178952",
@@ -354,7 +881,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121204665232842752/img/qq0EEb1LOpj_ccRl.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121181023849578666",
@@ -371,7 +898,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121180965745897472/img/X5iNr0i9S2YqZNNs.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121135904857473391",
@@ -388,7 +915,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121135870376067072/img/GoEwViIAEZQQRIpc.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121108930772553847",
@@ -405,7 +932,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121108909251584000/img/GSk3nUkwaPd9X-m3.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121107878287233362",
@@ -422,7 +949,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121107848776089600/img/KDz3mdihHSHVeAIe.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121074524171202890",
@@ -439,7 +966,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121074448686370817/img/Gd7JBeNC-dqFtPS0.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121061555554943154",
@@ -456,7 +983,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121061535963295744/img/yZbyY17yHQur9MEq.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2121053963869176020",
@@ -473,7 +1000,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2121053863960821760/img/IX-dfwy0VGopmEOi.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120987246354686163",
@@ -490,7 +1017,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2120987219280187392/img/c-TF9hhLvbv-7Mbo.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120900759843729784",
@@ -507,7 +1034,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1794555435546_4l1wo2_HW7z_6jWgAAmWWF.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120890943100662222",
@@ -524,7 +1051,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2120889668325818368/img/wh3hfJ9gcEaHmESg.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120853673743978844",
@@ -541,7 +1068,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2120853653669961728/img/S5Tta0fFcSwYz2KX.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120819798200439050",
@@ -558,7 +1085,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2120819740172271616/img/UjhvYqmSkt_zy-WD.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120773119656730876",
@@ -575,7 +1102,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2120772440276045824/img/J8ey3QU4p24Rv_Es.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120723829920084054",
@@ -592,7 +1119,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2120723818004074496/img/NIA4TyLqPm98IuwO.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120719289405894861",
@@ -609,7 +1136,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2120719276994662400/img/dq5gb2oQsEBS2cA5.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120708844758130702",
@@ -626,7 +1153,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2120708786948018176/img/ofMbER7M7O9LogFn.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120690412897911008",
@@ -643,7 +1170,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2120690395109625856/img/xDReOJwExrqE4_xd.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120688807154458980",
@@ -660,7 +1187,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2120688756705357825/img/OK_tdXkwIwZQswKi.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120688754209833384",
@@ -677,7 +1204,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2120688702535974912/img/D4KfgvnnUKV3IX_e.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120551010137444804",
@@ -694,7 +1221,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2120548874716884993/img/9R2wfIil1EoS6xrU.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120464049095782448",
@@ -711,7 +1238,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1794469220640_cwb6nw_HWz4DYhaEAA-c3T.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120405889450422661",
@@ -728,7 +1255,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2120405874514538497/img/U2BTY1GoxcK_8MUc.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120329925702070425",
@@ -745,7 +1272,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2120329878176407552/img/TsbogFKZAbJNeDHw.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120187935815565436",
@@ -762,7 +1289,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2120187828344594433/img/3vN89BH6eh_aoGl-.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120176451861549449",
@@ -779,7 +1306,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2120176411919151104/img/PK_Bq2OwpCWiS5x4.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2120086222349459727",
@@ -796,7 +1323,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2120085203473289217/img/ggZ7H_P0xCjSbilr.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2119995967185326364",
@@ -813,7 +1340,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1794469190329_exbzo9_HWphioSakAAIm6R.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2119974330063114595",
@@ -830,13 +1357,13 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2119974221870989312/img/gOSF_2wNTvuHQ3rZ.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2119818224338661830",
     "model": "grok-imagine",
     "mediaType": "video",
-    "title": "Static Background Particle Control Prompt",
+    "title": "Cinematic Fuel Tanker Video Prompt",
     "prompt": "Format: 16:9 horizontal, 4 seconds, iPhone 18 Pro 0.5x ultra wide, 4K 30fps, handheld walking POV.\n\nScene: Walking into Times Square in daytime. Towering glowing billboards on every side, crowds of tourists, yellow cabs crossing.\n\nAction: 0-2s walking forward through the crowd. 2-4s slow pan left to right across the wall of screens against blue sky.\n\nLighting: bright daylight mixed with colorful screen glow.\n\nAudio: diegetic only crowd chatter, street performer drum in distance, car horns.\nLast Frame: wide panorama of billboard canyon and crowd. All billboards show abstract colors and imagery only, no readable words. No on screen text, no captions, no logos, no watermarks.",
     "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2119818184048218112/img/EMr5_U0sEqalBgaQ.jpg",
     "videoUrl": null,
@@ -847,7 +1374,24 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2119818184048218112/img/EMr5_U0sEqalBgaQ.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
+  },
+  {
+    "id": "grok-imagine_2119748851271905456",
+    "model": "grok-imagine",
+    "mediaType": "video",
+    "title": "Static Background Particle Control Prompt",
+    "prompt": "Create an ultra-photorealistic, Hollywood-level cinematic 15-second video in 4K resolution. A massive stainless-steel fuel tanker truck, clearly designed for transporting diesel and petrol, is driving along a realistic modern highway during daylight....",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2119748603426295808/img/IM70t68JSavZojGD.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@Blair_54q0",
+    "authorUrl": "https://x.com/Blair_54q0",
+    "sourceUrl": "https://x.com/Blair_54q0/status/2119748851271905456",
+    "imageUrls": [
+      "https://pbs.twimg.com/amplify_video_thumb/2119748603426295808/img/IM70t68JSavZojGD.jpg"
+    ],
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2119589115398406567",
@@ -864,7 +1408,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2119588974729760768/img/K1NxpwqY16oouErY.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2119361779348496501",
@@ -881,7 +1425,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2119361463886241792/img/qvt2TGKEQOwidkz9.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2119232026230305214",
@@ -898,7 +1442,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2119231907724394497/img/wfoT3GsatWtlsjAW.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2119228089809187247",
@@ -915,7 +1459,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2119228045643137024/img/bw1bc677I2mKSES0.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2119005911503245593",
@@ -932,7 +1476,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2119005860622110721/img/l3Xz4NGljZ7z9vIg.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2119004183089074322",
@@ -949,7 +1493,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2119004090092974080/img/M55uu6ZEiUVUBidb.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2118934426633785350",
@@ -966,7 +1510,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2118934348334571520/img/QCbLeXA2bUs1ko4a.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2118927245159157921",
@@ -983,7 +1527,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2118927202855399424/img/J-681UUyaK-mmP5a.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2118871728680272112",
@@ -1000,7 +1544,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2118871611386515456/img/Tfb-eyjZPPKC0JK4.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2118762128475635964",
@@ -1017,7 +1561,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2118761821905584128/img/JMEVDEMR_5inYpJO.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2118658346840416611",
@@ -1034,7 +1578,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2118657831540838400/img/mE7DDYE04fJ9p1Ox.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2118521533421457741",
@@ -1051,7 +1595,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2118521388332150784/img/F14J6-9cAMYnqKLX.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2118387174093558252",
@@ -1068,7 +1612,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2118386448382459904/img/YBy0vRRPGCaswKYq.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2118342571592446154",
@@ -1085,7 +1629,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2115096039568883712/img/3H5aVATrpuG9vAiw.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2118327480918438306",
@@ -1102,7 +1646,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2118169027029663744/img/asNAYbWxjmoI9cAu.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2118285947921989988",
@@ -1119,7 +1663,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793951423787_2g1t88_HWVUat6a0AAOV7P.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2118283217383874730",
@@ -1136,7 +1680,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2118282841377345537/img/9CGR1l58Ow2LJFkx.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2118227641027416471",
@@ -1153,7 +1697,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2118227610325192704/img/4FUI-nhMxiGsE-0-.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2118214893291905466",
@@ -1170,7 +1714,7 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2118214379577466880/img/BwjxKE4VgaiN6GAp.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2118206409175453837",
@@ -1187,13 +1731,13 @@
     "imageUrls": [
       "https://pbs.twimg.com/amplify_video_thumb/2118206378787708928/img/6ObFG3H2YUNBW3jL.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   },
   {
     "id": "grok-imagine_2118184025399378348",
     "model": "grok-imagine",
     "mediaType": "video",
-    "title": "Stick to Police Car Transformation Video Prompt",
+    "title": "📚 More Prompts Available",
     "prompt": "Video Prompt (Grok Imagine)\nGlobal Settings & Consistency Maintenance\n * Character: Woman from @Image1 and @Image2 (same person). Completely maintain black tulle frill dress, ribbon choker at neck, black hair up-style, natural makeup.\n * Background/Atmosphere: Chic ruin-like space. Light and shadow hitting walls, mysterious and ennui atmosphere.\n * BGM: Melancholic and quiet chill lo-fi hip-hop, or ambient piano piece.\nCut Composition (Total 8 seconds / Switch every 4 seconds)\n[CUT 1] (0:00 - 0:04)\n * Reference Image: @Image1\n * Pose 1 (0:00 - 0:02): Right hand placed behind head, looking quietly at the camera with an ennui expression.\n * Pose 2 (0:02 - 0:04): Gaze drops slightly, fingertips gently touch the ribbon on the neck choker.\n[CUT 2] (0:04 - 0:08)\n * Reference Image: @Image2\n * Pose 1 (0:04 - 0:06): Left hand wrapped behind head, tilting neck slightly and smiling at the camera.\n * Pose 2 (0:06 - 0:08): Pull face back slightly, gently touching hair while shyly averting gaze.",
     "thumbnail": "https://cms-assets.youmind.com/media/1793951411817_swqq6d_HWQN4x3a0AAINdr.jpg",
     "videoUrl": null,
@@ -1204,550 +1748,6 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793951411817_swqq6d_HWQN4x3a0AAINdr.jpg"
     ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2118157892272496679",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Cowboy Eagle Head Alien Planet",
-    "prompt": "[Generation Goal]\nGenerate a continuous next-level transformation video. The core subject is a woman who drops a stick on the ground so it transforms into a police car; she gets inside the car, drives away, and catches a thief from the next street.\n\n[Event Script]\nAt the start: The woman stands holding a plain stick, focused and ready. She drops the stick onto the ground in front of her. The stick immediately begins transforming—stretching, reshaping, and glowing as it expands into a full-sized police car with lights, badge markings, and a solid body. She steps forward, opens the driver’s door, sits inside, closes the door, starts the engine, and drives away down the street.\n\nPrincipal event: The police car turns onto the next street. A thief is running ahead along the sidewalk or roadway, carrying stolen goods. The woman accelerates, positions the car to cut off the thief’s path, exits quickly, and catches the thief by grabbing and restraining him so he cannot escape.\n\nAt the end: The thief is securely caught and held by the woman next to the parked police car; the stick-to-police-car transformation remains complete and stable with no reversion.\n\n[Maintain Consistency]\nKeep the woman’s identity, clothing, and appearance consistent throughout. Maintain a single stick that fully becomes one police car. Preserve the causal sequence: drop → transform → enter car → drive away → catch the thief from the next street. Keep spatial relationships clear (ground drop location, street path, next-street capture). No dialogue or subtitles.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2118157848110829568/img/wq812izbBA7yJfHF.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Aiminithoughts",
-    "authorUrl": "https://x.com/Aiminithoughts",
-    "sourceUrl": "https://x.com/Aiminithoughts/status/2118157892272496679",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2118157848110829568/img/wq812izbBA7yJfHF.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2118055239005913545",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Female Character Crystal Suit Transformation",
-    "prompt": "A close-up of an old cowboy, staring at the sky at night. the camera pulls back to reveal that he is sitting on  a horse with a proportionately sized ￼head of an eagle. ￼As a camera continues to pull back it is revealed that they are on the top of dusty hill on an alien planet under alien stars. He turns his steed around and slowly rides off as the camera pulls back for a wide shot",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2118055156185227264/img/J3H4c43Dnw0pVIlt.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@methuselaschild",
-    "authorUrl": "https://x.com/methuselaschild",
-    "sourceUrl": "https://x.com/methuselaschild/status/2118055239005913545",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2118055156185227264/img/J3H4c43Dnw0pVIlt.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2118025535955591205",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Grok Imagine Prompt: Spider-Man costume at MSG",
-    "prompt": "[Generation Goal]\nGenerate a next-level transformation sequence where the female character drops laser energy from her hand to the ground, destroying everything around her, while her dress transforms into a white and black crystal suit.\n\n[Event Script]\nAt the start: She stands ready in her original form and dress, hand raised. \nPrincipal event: She channels and drops intense laser beams from her hand straight down to the ground. The lasers impact and erupt into a massive destructive wave that obliterates everything in the environment—structures shatter, debris flies, surfaces crack and vaporize in bright flashes. Simultaneously, her dress morphs and crystallizes: fabric hardens and reforms into a sleek white and black crystal suit, with sharp crystalline facets, glowing black veins, and reflective white armor plating that fully covers her body in a powerful new form. \nAt the end: She stands empowered in the completed white and black crystal suit amid the devastated surroundings, residual laser energy fading, destruction complete.\n\n[Maintain Consistency]\nKeep her core identity, facial features, body proportions, and the transformation's destructive outcome stable throughout. The crystal suit remains white and black only. No other characters appear.\n\nDisclaimer: This video is an AI-generated fictional sci-fi concept created for entertainment purposes only.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2118025342107688960/img/ADns-X_iBOBmN-bg.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Aiminithoughts",
-    "authorUrl": "https://x.com/Aiminithoughts",
-    "sourceUrl": "https://x.com/Aiminithoughts/status/2118025535955591205",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2118025342107688960/img/ADns-X_iBOBmN-bg.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2118021022171459947",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Car Driving Video Generation",
-    "prompt": "Have a spider man costume guy walk out on stage at Madison Square Garden with a box of Chinese food performing kill tony",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2118020441881133056/img/v3kE_4RZ4JT5ZNve.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@greenteasmokerX",
-    "authorUrl": "https://x.com/greenteasmokerX",
-    "sourceUrl": "https://x.com/greenteasmokerX/status/2118021022171459947",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2118020441881133056/img/v3kE_4RZ4JT5ZNve.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117961380464889953",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Laser Eye Crystal Optimus Evolution",
-    "prompt": "Generate me a new video using this prompt: \"A car driving\" with the following settings: 480p, 15s, auto.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117961303968948224/img/4fxSAuyTQql0gi5D.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@JosephDixo60750",
-    "authorUrl": "https://x.com/JosephDixo60750",
-    "sourceUrl": "https://x.com/JosephDixo60750/status/2117961380464889953",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117961303968948224/img/4fxSAuyTQql0gi5D.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117869379568492932",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Flying Dragons with Stardust",
-    "prompt": "[Generation Goal]\nGenerate a next-level transformation sequence in which she fires a laser beam from her eyes to the ground, the laser triggers an evolution reaction, and the energy crystallizes into a crystal-structure Optimus.\n\n[Event Script]\nAt the start she stands centered, eyes locked forward, body already charged with residual power from the previous stage. Both eyes suddenly emit twin high-intensity laser beams that strike the ground directly in front of her. On contact the lasers erupt into a spreading evolutionary field: the earth cracks, light cascades outward, and geometric crystal lattices rapidly grow and interlock. The forming crystal mass expands upward, facets multiplying and interlocking into a towering crystal-structure Optimus. The final form fully materializes—an imposing crystalline Optimus Prime—standing complete and stable as the residual laser energy fades.\n\n[Maintain Consistency]\nKeep her identity, eye-laser emission, and the exact evolution-to-crystal process stable; the only final entity created is the crystal-structure Optimus, with no added characters or alternate outcomes.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117869075825332225/img/edm2usuXlYUr39lp.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Aiminithoughts",
-    "authorUrl": "https://x.com/Aiminithoughts",
-    "sourceUrl": "https://x.com/Aiminithoughts/status/2117869379568492932",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117869075825332225/img/edm2usuXlYUr39lp.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117853925177221209",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Grok Imagine Future Ninja Dress Prompt",
-    "prompt": "Add one tiny pale green dragon and one shiny light blue dragon flying slowly around   Leaving stardust with each wing beat",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117853828729217024/img/_UDmHIIc2gMiLSdR.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@HawkinsonLindy",
-    "authorUrl": "https://x.com/HawkinsonLindy",
-    "sourceUrl": "https://x.com/HawkinsonLindy/status/2117853925177221209",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117853828729217024/img/_UDmHIIc2gMiLSdR.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117844350847840763",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Grok Bag Armor Transformation",
-    "prompt": "\"A future kunoichi standing against a backdrop of a city lined with pink and light purple skyscrapers, wearing a black bun hairstyle and a ninja dress based on cyan and black. Aspect ratio 9:16. No text please 🥷\"",
-    "thumbnail": "https://cms-assets.youmind.com/media/1793865241306_98do0q_HWQXzhabwAAQF0c.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@hanagekkou",
-    "authorUrl": "https://x.com/hanagekkou",
-    "sourceUrl": "https://x.com/hanagekkou/status/2117844350847840763",
-    "imageUrls": [
-      "https://cms-assets.youmind.com/media/1793865241306_98do0q_HWQXzhabwAAQF0c.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117832838594896196",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Woman Bag to Optimus",
-    "prompt": "[Generation Goal]\nGenerate a pure cinematic next-level Transformations Sci-Fi cyberpunk sequence in which her bag transforms her into a full metallic combat armor suit. The core subject is the woman, and the principal event is the bag initiating a complete high-tech metamorphosis that ends with her fully clad in advanced metallic combat armor.\n\n[Event Script]\nAt the start: A lone woman stands in a rain-slicked neon-drenched cyberpunk alley at night. Towering holographic advertisements and dense vertical architecture glow behind her. She wears a stylish contemporary outfit and carries a sleek high-tech bag on her shoulder. Moody cyan, magenta, and deep purple light reflects off wet pavement and glass.\n\nPrincipal event: The bag activates with a low-frequency energy pulse. Nanite streams and liquid-metal tendrils erupt from it, rapidly wrapping around her body in a continuous, fluid cascade. The material flows over her skin, limbs, and torso, building layered metallic plates, articulated joints, glowing energy conduits, reinforced plating, and an advanced combat helmet that forms around her head. Sparks of plasma, holographic interface fragments, and volumetric light trails spiral around her as the armor locks into place. Her posture shifts from civilian to combat-ready stance.\n\nAt the end: She stands fully transformed in a complete full-body metallic combat armor suit of seamless high-tech plates with glowing cyan energy lines, helmet visor illuminated, the original bag fully integrated and gone. Rain continues to streak across the polished metal surfaces under cinematic neon lighting.\n\n[Visual Style and Mood]\nPure cinematic next-level Sci-Fi cyberpunk aesthetic. Ultra-detailed metallic surfaces with wet reflections, volumetric god rays cutting through rain and holographic fog, high-contrast neon color grading, anamorphic lens flares, and rich atmospheric depth. The transformation feels powerful, fluid, and inevitable.\n\n[Camera]\nBegins in a dramatic medium-wide shot establishing the alley and the woman. Smooth tracking orbit circles her as the nanites activate, then pushes in tightly to capture the liquid-metal flow across her body. Dynamic low-angle heroic push-in as the final armor plates lock and the helmet seals. Ends on a powerful slow dolly-out revealing the fully armored figure silhouetted against the glowing cityscape.\n\n[Sound]\nDeep sub-bass rumble as the bag activates, layered with sharp metallic morphing and nanite swarm whooshes, crackling energy discharges, and heavy hydraulic plate-locking impacts. Ambient cyberpunk rain, distant traffic, and holographic hums. Ends with a powerful resonant armor-power-up tone and a single sustained cinematic swell.\n\n[Maintain Consistency]\nKeep the single woman as the only subject. The bag is the exclusive source of the transformation and fully integrates into the final armor. Armor is complete, metallic, full-body combat style with no partial coverage. N",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117832745493897216/img/Xvh3ToZ7O-Hbtjpj.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Aiminithoughts",
-    "authorUrl": "https://x.com/Aiminithoughts",
-    "sourceUrl": "https://x.com/Aiminithoughts/status/2117832838594896196",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117832745493897216/img/Xvh3ToZ7O-Hbtjpj.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117796166192578893",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Grok Imagine Video Prompt: Women Walking with Sabers",
-    "prompt": "[Generation Goal]\nGenerate a next-level transformation video of a woman who drops her bag on the ground; the bag suddenly transforms into herself as Optimus.\n\n[Event Script]\nAt the start she stands holding the bag, then deliberately drops it onto the ground. The bag hits the surface and immediately begins a dramatic high-energy transformation: it expands, unfolds, metallic plating and mechanical joints emerge, glowing energy lines race across the shifting form, armor panels lock into place, and the bag fully reforms into her exact self as Optimus — standing tall, powerful, fully armored, and ready. At the end she (as Optimus) stands confidently in place of the bag, the transformation complete.\n\n[Maintain Consistency]\nShe and her Optimus form remain the same single character throughout; the bag is the sole source of the transformation and completely becomes her Optimus self with no extra objects or characters remaining.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117796038522396672/img/dXvU0eXEhlJxm8Kg.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Aiminithoughts",
-    "authorUrl": "https://x.com/Aiminithoughts",
-    "sourceUrl": "https://x.com/Aiminithoughts/status/2117796166192578893",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117796038522396672/img/dXvU0eXEhlJxm8Kg.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117779510976290960",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "80s Sitcom Scene with Super Model Secret",
-    "prompt": "Camera Dollie’s back as the two women casually walk forward towards camera, Chinese woman looks at other woman as they walk,no hitch in stride, no weird actions, no fast walking, they keep sabers in their hands, no morphing, no unnatural movements",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117779481158914048/img/azt0cuqU6jGP_ZA4.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@GentugoMartukro",
-    "authorUrl": "https://x.com/GentugoMartukro",
-    "sourceUrl": "https://x.com/GentugoMartukro/status/2117779510976290960",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117779481158914048/img/azt0cuqU6jGP_ZA4.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117727865550856421",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Integrate Picture into Scene Video",
-    "prompt": "A scene from an 80s sitcom with a teenage girl is pleading with a super model to reveal the secret to her perfect complexion and figure. The super model pauses a moment then reveals a small compressor and airbrush.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117727841836261376/img/HQOyNuD1MB10NKny.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Rust_E",
-    "authorUrl": "https://x.com/Rust_E",
-    "sourceUrl": "https://x.com/Rust_E/status/2117727865550856421",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117727841836261376/img/HQOyNuD1MB10NKny.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117706298162852285",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Elon Musk Floating in Monochromatic Water Video Prompt",
-    "prompt": "Integrate this picture into the scene prompt run together previous videos and integrate a A creative imaginative picture of message with previous videos",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117706260296425472/img/TkAmlW2hzf5YNAQa.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Prophecy120",
-    "authorUrl": "https://x.com/Prophecy120",
-    "sourceUrl": "https://x.com/Prophecy120/status/2117706298162852285",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117706260296425472/img/TkAmlW2hzf5YNAQa.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117671226097483934",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Cyberpunk Train Robot Transformation",
-    "prompt": "[Generation Goal]\nGenerate a continuous floating video of Elon Musk in water of the exact same color as the surrounding floating water, with Elon Musk gently floating and suspended within it.\n\n[Event Script]\nAt the start: Elon Musk is fully immersed and floating weightlessly in the monochromatic water, body relaxed and buoyant, limbs slightly outstretched in a natural floating pose.\nPrincipal event: He drifts slowly and continuously, rising and falling with subtle water currents, body gently rotating or shifting while remaining fully submerged and suspended, water of the identical color flowing around and over him without breaking the surface.\nAt the end: Elon Musk remains stably floating and suspended in the same-color water, still fully immersed, with calm continuous motion.\n\n[Maintain Consistency]\nKeep Elon Musk’s identity, facial features, hairstyle, and body proportions stable throughout. The water color remains uniform and identical to the floating water surrounding him at all times. No other people, objects, or color changes appear. Motion stays slow, natural, and continuous with no sudden movements or surface breaks.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117671174524276737/img/r8RAvhFoJOKn4Qzx.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Aiminithoughts",
-    "authorUrl": "https://x.com/Aiminithoughts",
-    "sourceUrl": "https://x.com/Aiminithoughts/status/2117671226097483934",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117671174524276737/img/r8RAvhFoJOKn4Qzx.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117622653720707335",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Terafab Ball Drop Transformation Prompt",
-    "prompt": "[Generation Goal]\nGenerate a next-level sci-fi video of a futuristic high-speed train undergoing a complete mechanical robotic transformation into a towering bipedal combat robot.\n\n[Event Script]\nAt the start: A sleek, aerodynamic silver-and-black bullet train races along elevated maglev tracks through a neon-lit cyberpunk megacity at night, engines humming with blue energy trails, city lights streaking past.\nPrincipal event: The train begins its complete transformation sequence. Front locomotive panels split open with hydraulic precision, revealing glowing core reactors. Side carriages fold and reconfigure: wheels retract into complex mechanical legs that unfold and lock into place, forming armored bipedal limbs. The main body rotates 90 degrees, elevating into a massive humanoid torso with interlocking armored plating. The front nose cone morphs into a detailed robotic head with visor eyes that ignite in red-orange light. Arms assemble from roof and undercarriage modules, complete with multi-jointed mechanical hands and energy weapon mounts. All segments lock together with sparks, steam, and hydraulic pistons slamming into final position.\nAt the end: The fully transformed giant robotic mech stands upright on the tracks, towering over the city skyline in a powerful battle-ready pose, chest core glowing brightly, ready for action.\n\n[Visual Style]\nUltra-detailed mechanical sci-fi transformation with intricate interlocking armor plates, visible gears, pistons, cables, and energy conduits. Hyper-realistic metallic textures with chrome, matte black, and glowing neon blue/red accents. Cinematic cyberpunk atmosphere with volumetric lighting, lens flares, and particle effects from steam and sparks.\n\n[Camera]\nDynamic multi-angle sequence: starts with a low tracking shot alongside the speeding train, switches to dramatic orbiting shots during the transformation, rapid cuts to close-ups of transforming parts (wheels becoming feet, panels folding into armor), then pulls back into a heroic low-angle wide shot of the completed robot standing tall against the neon city.\n\n[Sound]\nDeep rumbling train engines transition into heavy hydraulic hisses, metallic clanks, grinding gears, powering-up energy whooshes, and a final deep bass mechanical roar as the robot fully activates. Ambient cyberpunk city noise and distant traffic.\n\n[Maintain Consistency]\nPreserve the single continuous transformation of one train into one complete robot. Keep all mechanical parts originating from the original train structure. Maintain consistent sci-fi design language, glowing energy accents, and cyberpunk night environment throughout.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117622516717928448/img/1NIOWBUtsdb37GpP.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Aiminithoughts",
-    "authorUrl": "https://x.com/Aiminithoughts",
-    "sourceUrl": "https://x.com/Aiminithoughts/status/2117622653720707335",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117622516717928448/img/1NIOWBUtsdb37GpP.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117553931559825645",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Paper to SpaceX Rocket Transformation Video Prompt",
-    "prompt": "[Generation Goal]\nGenerate a continuous next-level transformation video of the woman. She holds a ball in her hand, deliberately drops it onto the ground, the ball impacts and blasts, and from the explosion a complete Terafab materializes and fully forms.\n\n[Event Script]\nAt the start: The woman stands in an open clear space, arm extended forward, gripping the ball securely in her hand, looking down at it with focused intensity.\nPrincipal event: She opens her fingers and drops the ball straight down. The ball hits the ground hard, immediately detonates in a sharp bright blast of light, energy, and expanding particles. From the center of the blast a Terafab rapidly constructs itself — structure assembling, surfaces solidifying, and form completing.\nAt the end: The original ball is gone, the blast fully fades, and a fully formed intact Terafab rests solidly on the ground in its place. The woman stands nearby, watching the completed result.\n\n[Maintain Consistency]\nKeep the woman’s identity, appearance, clothing, and count unchanged throughout. Keep exactly one ball that is dropped and destroyed in the blast. Keep the resulting single complete Terafab as the only final object on the ground. Preserve the open ground space and the clear cause-and-effect sequence of drop → impact blast → Terafab formation.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117553831756308480/img/Xk-uMqzsAOvGo7bA.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Aiminithoughts",
-    "authorUrl": "https://x.com/Aiminithoughts",
-    "sourceUrl": "https://x.com/Aiminithoughts/status/2117553931559825645",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117553831756308480/img/Xk-uMqzsAOvGo7bA.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117514672920207810",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Grok Imagine Video Prompt: Hands Shuffling Cards",
-    "prompt": "[Generation Goal]\nGenerate a high-end continuous video of a next-level transformation sequence in which ordinary paper evolves into a complete SpaceX rocket.\n\n[Event Script]\nAt the start: a single sheet of clean white paper rests flat and motionless on a dark surface under soft studio lighting.  \nPrincipal event: the paper suddenly folds and creases itself with precise origami-like movements, rapidly assembling into a geometric rocket form. The structure expands, hardens, and morphs into the sleek white body of a SpaceX Falcon 9 rocket with black interstage, grid fins, and landing legs. Fine metallic details and the SpaceX logo appear across the fuselage as the paper texture fully dissolves into polished aerospace composite. Propellant tanks pressurize, engines ignite with bright blue flame, and the completed rocket lifts off vertically.  \nAt the end: the fully transformed SpaceX rocket accelerates upward into a star-filled black sky, leaving a clean white exhaust trail.\n\n[Maintain Consistency]\nKeep exactly one continuous object throughout the transformation—from the initial paper sheet to the final SpaceX rocket—with no additional objects or copies appearing. Preserve clean white-to-black SpaceX color scheme, accurate Falcon 9 silhouette, and smooth, high-fidelity material metamorphosis without breaking the single-object identity.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117514318187044864/img/DZcYFvnzswmnQrId.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Aiminithoughts",
-    "authorUrl": "https://x.com/Aiminithoughts",
-    "sourceUrl": "https://x.com/Aiminithoughts/status/2117514672920207810",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117514318187044864/img/DZcYFvnzswmnQrId.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117472779100442701",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Dress to Armor & Rabbit to Bike",
-    "prompt": "Close-up of a person's hands shuffling a deck of playing cards on a wooden table, handheld phone video.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117472338543583233/img/LMCNHJ8vTEaOoyhk.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@ncdsoffiecl",
-    "authorUrl": "https://x.com/ncdsoffiecl",
-    "sourceUrl": "https://x.com/ncdsoffiecl/status/2117472779100442701",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117472338543583233/img/LMCNHJ8vTEaOoyhk.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117435530942238748",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Majestic Tiger Mountain Jump",
-    "prompt": "[Generation Goal]\nGenerate a next-level transformation and evolution video of the woman. She first drops a water bottle at her feet, then her dress transforms into a white metallic combat armor suit, and at the end the rabbit transforms into a heavy Tesla motorbike that she rides away on.\n\n[Event Script]\nAt the start: The woman stands calmly holding a clear water bottle. A rabbit rests near her feet. She deliberately drops the water bottle so it lands at her feet and water spills outward. The moment the bottle hits the ground, glowing energy spreads from the impact.\nPrincipal event: Her ordinary dress rapidly transforms into a sleek white metallic combat armor suit — segmented plating, reinforced joints, polished reflective surfaces, and integrated combat detailing form around her body while she stands ready. Immediately after the armor fully locks into place, the rabbit begins its transformation: its body expands, hardens, and restructures into a heavy black-and-silver Tesla motorbike with solid metallic bodywork, glowing electric accents, and powerful wheels.\nAt the end: The fully armored woman mounts the heavy Tesla motorbike, grips the handlebars, and rides away at speed into the distance.\n\n[Maintain Consistency]\nKeep the same woman throughout: her identity, face, hair, and body proportions remain unchanged. The armor stays white metallic and combat-ready once formed. The rabbit fully becomes one heavy Tesla motorbike with no residual animal features. The sequence remains continuous: bottle drop → dress-to-armor evolution → rabbit-to-motorbike evolution → she rides away.\n\nDisclaimer: \nThis video is an AI-generated fictional sci-fi concept created for entertainment purposes only. The futuristic transformations, robotic armor, and special effects are imaginary and do not represent real technology or events.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117435480140595200/img/9luLTNJO0iTegk7_.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Aiminithoughts",
-    "authorUrl": "https://x.com/Aiminithoughts",
-    "sourceUrl": "https://x.com/Aiminithoughts/status/2117435530942238748",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117435480140595200/img/9luLTNJO0iTegk7_.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117358796158746693",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Seahawk Lifting Grizzly Prompt",
-    "prompt": "Create a dramatic scene where a majestic semi transparent tiger radiating light jumps out the heart of a mountain. Add victorious music.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117358778433564672/img/qVmkzELTw22m0DBg.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@A0448492963657",
-    "authorUrl": "https://x.com/A0448492963657",
-    "sourceUrl": "https://x.com/A0448492963657/status/2117358796158746693",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117358778433564672/img/qVmkzELTw22m0DBg.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117304700156657856",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Chrome Android Neural Awakening",
-    "prompt": "A Seahawk with Seahawk colored sweater lifting a Grizzly with it’s claws and dropping it in puget sound @Seahawks",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117304682750091264/img/xweMEEr1e4180c2z.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@HistoryGuy510",
-    "authorUrl": "https://x.com/HistoryGuy510",
-    "sourceUrl": "https://x.com/HistoryGuy510/status/2117304700156657856",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117304682750091264/img/xweMEEr1e4180c2z.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117270520106520868",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Grok Imagine Prompt: Snowfall and Cherry Blossoms",
-    "prompt": "Extreme close-up cinematic render of a chrome android woman's face, eyes closed, serene, on a bright white-to-icy-blue high-key background. Large sections of the mirror-chrome facial skin have retracted along hairline panel seams to reveal dense biomechanical nanotechnology beneath: rows of miniature pistons and connecting rods flexing, coiled springs, interlocking micro gear trains, tiny silver motherboards with microchips, capacitors, resistors and solder traces, braided fiber-optic cables and glowing icy blue and cyan circuit lines running across the cheek, jaw and temple. The eyelids have a visible tiny hinge mechanism; a closed eye's iris is faintly visible beneath. Mirror chrome, pure white highlights, icy blue LED accents, intricately tiny but clearly recognizable mechanics and electronics, photorealistic 3D render.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117246398756249601/img/5AzQdj3BTra1ST7F.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@RockGrokAI",
-    "authorUrl": "https://x.com/RockGrokAI",
-    "sourceUrl": "https://x.com/RockGrokAI/status/2117270520106520868",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117246398756249601/img/5AzQdj3BTra1ST7F.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117259728007159931",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Camera Zoom into Cat House",
-    "prompt": "A next-level cinematic video of soft snowfall drifting through cherry blossoms in full bloom. Delicate pink petals and white snowflakes fall together through the air, swirling gently and catching the light. The camera slowly glides forward and slightly upward through the flowering trees, then drifts into an intimate close-up on a woman’s eyes. Her eyes are large, expressive, and luminous, framed by soft falling snowflakes and floating cherry blossom petals that blur softly in the foreground and background. Warm golden light filters through the trees, creating a dreamy, ethereal atmosphere. The camera moves with smooth, floating cinematic motion, holding the emotional power of her gaze as snow and petals continue to drift past. Ambient sound of quiet wind, soft falling snow, and the faint rustle of blossoms.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117259659534872577/img/haHQzQ23_JoXS2g2.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Aiminithoughts",
-    "authorUrl": "https://x.com/Aiminithoughts",
-    "sourceUrl": "https://x.com/Aiminithoughts/status/2117259728007159931",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117259659534872577/img/haHQzQ23_JoXS2g2.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117183034248298948",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Grok Imagine Soldier Armor Assembly Video Prompt",
-    "prompt": "Camera moves through the bushes fast towards the house, the door opens and inside we discover the cat.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117182995366879232/img/Av3Bv6H4yO6r2cp-.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@JosephDixo60750",
-    "authorUrl": "https://x.com/JosephDixo60750",
-    "sourceUrl": "https://x.com/JosephDixo60750/status/2117183034248298948",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117182995366879232/img/Av3Bv6H4yO6r2cp-.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117146990882521125",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Grok Imagine Prompt: Halloween Celebration",
-    "prompt": "[Generation Goal]\nGenerate a continuous, high-intensity sci-fi combat transformation sequence of a fully armored soldier converting into next-level combat dress. The core subject is a single elite warrior who begins in base combat dress and ends fully cooked in advanced combat armor, weapons deployed and ready.\n\n[Subjects and Relationships]\nA single elite combat operator stands alone. Identity, body proportions, and silhouette remain consistent from start to finish. No secondary characters appear.\n\n[Event Script]\nAt the start: the operator stands in standard combat dress (tactical pants, fitted combat top, boots) under dim hangar lighting, bare of heavy armor.  \nPrincipal event: nano-forged plating rapidly materializes and locks over the body in sequential waves—chest and back plates first, then articulated limb armor, shoulder pauldrons, and helmet. Integrated hard-points deploy a primary plasma rifle that snaps into the right-hand hard-point, a secondary energy blade that extends from the left forearm, and twin shoulder-mounted micro-missile pods that unfold and arm. Servo actuators glow with cold blue energy as joints seal and systems power up.  \nAt the end: the operator stands fully locked in next-level combat armor, weapons charged and ready, visor lighting up with targeting HUD, stance aggressive and combat-ready.\n\n[Visual Style]\nHard-surface sci-fi armor with matte black composite plating, glowing cyan energy conduits, and sharp angular geometry. Material finish is fully cooked—battle-worn yet pristine, with subtle heat distortion and residual energy particles.\n\n[Camera]\nDynamic one-take style: begins on a medium full-body shot, slowly circles while the armor forms, then pushes in tight on the final armed pose as the last plates lock and weapons power on.\n\n[Sound]\nDeep metallic locking clanks and hydraulic hisses, rising power-up hum of energy weapons, final sharp arming click, and a low, aggressive bass pulse as the transformation completes. No dialogue or subtitles.\n\n[Maintain Consistency]\nKeep one continuous operator identity, single set of weapons, consistent armor color scheme (black/cyan), and spatial orientation throughout the transformation.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117146941893017600/img/zRr752esbQ41dbu9.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Aiminithoughts",
-    "authorUrl": "https://x.com/Aiminithoughts",
-    "sourceUrl": "https://x.com/Aiminithoughts/status/2117146990882521125",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117146941893017600/img/zRr752esbQ41dbu9.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117140748261057006",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Grok Imagine Video Prompt: Cat Jumping on Windowsill",
-    "prompt": "3girls in halloween costumes celebrating the halloween festival on a street , waiving hands to the viewer in a playful mood",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117140720343822336/img/q8jlbnRrTvsPI7Gm.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Clyyinnore",
-    "authorUrl": "https://x.com/Clyyinnore",
-    "sourceUrl": "https://x.com/Clyyinnore/status/2117140748261057006",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117140720343822336/img/q8jlbnRrTvsPI7Gm.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117112032793174219",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Moon Goddess Water Pouring Earth",
-    "prompt": "An orange tabby cat jumps up onto a sunny windowsill in a cozy apartment, handheld phone video.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117111170024853505/img/lumtYOISg3OPwzMI.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@ncdsoffiecl",
-    "authorUrl": "https://x.com/ncdsoffiecl",
-    "sourceUrl": "https://x.com/ncdsoffiecl/status/2117112032793174219",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117111170024853505/img/lumtYOISg3OPwzMI.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117102312493580748",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Cosmic Goddess Star Ignition Video",
-    "prompt": "Moon goddess circling around Earth, she bends and takes water in an intricate jar then pours it over the whole Earth, the Earth flourishes",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117102288216993792/img/svNKF3J8iqFYSMs_.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@SaSHeaven26",
-    "authorUrl": "https://x.com/SaSHeaven26",
-    "sourceUrl": "https://x.com/SaSHeaven26/status/2117102312493580748",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117102288216993792/img/svNKF3J8iqFYSMs_.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117097871967486131",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Racing Car Interior View",
-    "prompt": "The moon and the universe , a goddess swirling around spaceships orbiting , a cosmic explosion a earth appears . Second frame: a star ignites the goddess takes the star throws it upon the earth ....\n\nGoodnight my sweet voyagers🤫.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117097850295242753/img/V9NqPCcLbJijEV97.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@SaSHeaven26",
-    "authorUrl": "https://x.com/SaSHeaven26",
-    "sourceUrl": "https://x.com/SaSHeaven26/status/2117097871967486131",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117097850295242753/img/V9NqPCcLbJijEV97.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117081951379038234",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Tesla Motorbike Bag Transformation Prompt",
-    "prompt": "Make the steering wheel a racing one and race down the interstate with a bounce of cars 🚘 in the way put in the car! Cool",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117081936430510081/img/iqu5AVs1qvT5Sw0N.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@jurgesen_robert",
-    "authorUrl": "https://x.com/jurgesen_robert",
-    "sourceUrl": "https://x.com/jurgesen_robert/status/2117081951379038234",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117081936430510081/img/iqu5AVs1qvT5Sw0N.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117080385129787552",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "Girl Stealing Candy",
-    "prompt": "[Generation Goal]\nGenerate a next-level transformation video where the woman drops her bag on the ground, the bag transforms into a heavy Tesla Motorbike, and she mounts it and rides away.\n\n[Event Script]\nAt the start: A woman stands in an open outdoor setting holding a bag. She casually drops the bag onto the ground.\nPrincipal event: The bag immediately begins a dramatic next-level transformation — it expands, reshapes, and morphs with glowing energy effects, metallic panels folding out, wheels forming, and the structure solidifying into a heavy, powerful Tesla Motorbike with sleek futuristic Tesla design, large frame, glowing accents, and solid presence. She then steps forward, mounts the fully formed heavy Tesla Motorbike, grips the handlebars, starts it with a low powerful hum, and rides away into the distance.\nAt the end: The woman is riding the heavy Tesla Motorbike away, bag completely gone, only the bike remaining as she departs.\n\n[Maintain Consistency]\nKeep the woman’s identity, appearance, and clothing stable throughout. Maintain a single bag that fully becomes the only heavy Tesla Motorbike. Ensure continuous spatial relationships and clear transformation sequence from bag drop to bike formation to ride-away. No other objects or characters appear.",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117079154629689344/img/j9x56KuU5jABSSZz.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Aiminithoughts",
-    "authorUrl": "https://x.com/Aiminithoughts",
-    "sourceUrl": "https://x.com/Aiminithoughts/status/2117080385129787552",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117079154629689344/img/j9x56KuU5jABSSZz.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
-  },
-  {
-    "id": "grok-imagine_2117071815981887536",
-    "model": "grok-imagine",
-    "mediaType": "video",
-    "title": "📚 More Prompts Available",
-    "prompt": "Girl has brown eyes and is Stealing candy by a brick house fire place inside a house",
-    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117071802144866304/img/J-DT4vxDJrVfpAgF.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@ScreechR6",
-    "authorUrl": "https://x.com/ScreechR6",
-    "sourceUrl": "https://x.com/ScreechR6/status/2117071815981887536",
-    "imageUrls": [
-      "https://pbs.twimg.com/amplify_video_thumb/2117071802144866304/img/J-DT4vxDJrVfpAgF.jpg"
-    ],
-    "syncedAt": "2026-11-16T10:13:37Z"
+    "syncedAt": "2026-11-23T11:23:39Z"
   }
 ]
