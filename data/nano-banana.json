@@ -14,7 +14,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1763886933714_5zqn1e_G6QBjQHbgAE3Yt_.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2013550795224961492",
@@ -31,7 +31,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1768962051381_l9uih4_537980579-6f29d32a-c786-40c4-bd5a-79c640737496.png"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_1992096860765561190",
@@ -48,7 +48,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1763885651870_4szbai_G6VZiROagAAqsIh.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_1991796624646091091",
@@ -65,7 +65,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1763886061720_fzgqaq_G6RIeSZXgAA7cOf.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2005822648027091031",
@@ -82,7 +82,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1767455034932_ivuvu0_G9V-MszakAEAIBw.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2004212035333365763",
@@ -99,7 +99,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1766940094520_1mg5pd_G8_m2ZVWEAAMG7y.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_1992173611520868372",
@@ -116,7 +116,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1763885620059_vzaj75_G6WfVvIbAAEgvYg.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_1976485558319722711",
@@ -133,7 +133,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1763889946850_689z0h_G23i3sJW0AASGUw.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_1995497350543110411",
@@ -150,7 +150,41 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1764915832381_renotr_G7FuPlzbYAAsuo2.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
+  },
+  {
+    "id": "nano-banana_2125214098938048614",
+    "model": "nano-banana",
+    "mediaType": "image",
+    "title": "🖼️ Generated Images",
+    "prompt": "Macro photography of an artisanal stop-motion puppet of an {argument name=\"subject\" default=\"elderly man with a large papier-mâché head and very thin neck\"}. 2D features drawn in black ink: huge tired eyes and painted round glasses. He has a messy beard made of grey thread and wears a mustard wool vest over a dark shirt. Background of a miniature workshop, heavily blurred with soft side lighting, 1:1 aspect ratio.",
+    "thumbnail": "https://cms-assets.youmind.com/media/1795587717648_cqk74o_HX2FlkhWsAEZyi4.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@AJMorales73",
+    "authorUrl": "https://x.com/AJMorales73",
+    "sourceUrl": "https://x.com/AJMorales73/status/2125214098938048614",
+    "imageUrls": [
+      "https://cms-assets.youmind.com/media/1795587717648_cqk74o_HX2FlkhWsAEZyi4.jpg"
+    ],
+    "syncedAt": "2026-11-30T12:27:54Z"
+  },
+  {
+    "id": "nano-banana_2125012883276992564",
+    "model": "nano-banana",
+    "mediaType": "image",
+    "title": "🖼️ Generated Images",
+    "prompt": "Please attach photos of your face and clothes.\n\nAttached images: Image 1 = Face reference, Image 2 = Clothing reference.\nFace/Hair: Make it the same person as in Image 1 (same face, hairstyle, hair color). Do not use the clothing, pose, or background from that image.\nClothing: Dress them in the exact clothes from Image 2. Do not use the face, hair, body type, or pose from that image.\nReference Priority: Even if the lines below mention different clothes or hairstyles than the attached images, follow the attached images for face, hair, and clothing.\n[Instruction] Create a new photo as if taken with a real camera. Smartphone vertical aspect ratio 9:16.\n\n[Scene]\nLocation: A hilltop overlook with a view of the sea at sunset\nScenario: She notices you\nScene Type: Sunset hilltop overlook by the sea. She was walking while gazing at the scenery. Noticing a voice calling her, she turns back mid-step, showing a relieved smile (she notices you).\nRelationship with You: Classmate sitting next to you\nLighting: Sunset light from upper left, left side of face bright, right side soft shadow, rim light on hair, sparkling sea surface becomes bokeh in background\nAtmosphere: Wide sea and sky, feeling of relief upon being noticed\nBackground is clean and orderly.\n\n[Subject]\nAdult Japanese woman.\nHairstyle: Bob\nPose: Turning back over right shoulder mid-stride while walking. Body remains facing the sea, both arms lowered naturally, hair and skirt hem swaying in the sea breeze and turning motion.\nExpression: Relieved smile upon noticing, turning face from scenery, natural eyebrows, catchlights in pupils.\nGaze: Looking at camera over right shoulder.\n\n[Details]\nComposition: Medium shot up to thighs, slightly looking up from one step below, aligned to right of frame. Large bokeh of overlook railing at bottom foreground, empty space of sky and sea spreading to left.\nDistance: Right-aligned medium shot up to thighs, slightly looking up from one step below.\nLens: 85mm lens\nCamera: Full-size camera\nColor Tone: Blue of sea and sky with warm sunset colors\nRatio: Smartphone vertical 9:16\nStyle: Photo taken with a real camera. Skin, hair, and fabric textures remain natural.\n\n[Constraints]\nThe camera is the eyes of a classmate of the same age (you) who is present there. Do not show the viewer's hands or body.\nIt is okay if a female classmate appears small in the background (only back or profile, heavily blurred). She should not look at the camera, approach her, or stand out more than her. No one else in foreground or in front of her.\nCamera above chest height. Focus on face and gestures.\nDo not change skin tone from reference image. Express shyness or joy through eyes, mouth, hands, posture.\nNo men appearing. Healthy and natural portrait.\nNo readable text, logos, or watermarks.\nDo not make it anime, illustration, or CG.",
+    "thumbnail": "https://cms-assets.youmind.com/media/1795587719196_bom6he_HX2PjYta8AEfBBs.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@kawagoe_ai",
+    "authorUrl": "https://x.com/kawagoe_ai",
+    "sourceUrl": "https://x.com/kawagoe_ai/status/2125012883276992564",
+    "imageUrls": [
+      "https://cms-assets.youmind.com/media/1795587719196_bom6he_HX2PjYta8AEfBBs.jpg"
+    ],
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2124337084575932832",
@@ -167,7 +201,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1795328440179_sfp84l_HXl2rZkaIAAIUJo.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2123415106650611885",
@@ -184,7 +218,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1795155693390_jif9m3_HXfiw3MaQAAtOIY.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2123293895543185501",
@@ -201,7 +235,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1795069374463_lg1czd_HXdzDwIbkAAljPp.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2122701137539399799",
@@ -218,7 +252,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1795242031940_e3rtkz_HXVZbOPb0AADd0W.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2121243826673349104",
@@ -235,7 +269,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1794637199468_f9prvu_HXAsAeGa8AAhek0.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2121201759297339607",
@@ -252,7 +286,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1794637199557_wso39e_HXAEyG8bAAAcEj-.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2118658181018907099",
@@ -269,7 +303,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1794032633499_v8h701_HWb797aacAA7gkV.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2118522982247309322",
@@ -286,7 +320,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1794032633640_q65umc_HWaBanFbsAAVgI1.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2118475455150039154",
@@ -303,7 +337,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1794032635223_qqktb4_HWZV1pybYAAp90N.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2118144960243572839",
@@ -320,7 +354,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793859752917_h971j8_HWUpVCxboAApQvJ.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2118025493119136101",
@@ -337,7 +371,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793859752934_39j9u1_HWQlPr2bwAA7bv-.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2115828745101828419",
@@ -354,7 +388,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793341520435_01uvas_HVzu_jyaQAAP7A-.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2115291131521241198",
@@ -371,7 +405,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793168680321_hiot05_HVsFKipaIAAQP00.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2114557368147366066",
@@ -388,7 +422,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793082739360_6x7srh_HVhqXV-aYAAwNUo.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2113828387169116232",
@@ -405,7 +439,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1792909738848_mcn9bb_HVXS6kuaIAA3SKL.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2113652258772783233",
@@ -422,7 +456,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1792823502170_5dzm3u_HVUxhdMbIAA9_Av.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2113604713631678955",
@@ -439,41 +473,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1792823502245_imdqpo_HVUH5vAbEAAMeK3.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
-  },
-  {
-    "id": "nano-banana_2113536852603134291",
-    "model": "nano-banana",
-    "mediaType": "image",
-    "title": "🖼️ Generated Images",
-    "prompt": "Photorealistic ultra close-up portrait of a young East Asian woman with soft dusty pink short hair styled in a loose side braid. She is looking at the camera with a gentle, warm smile.\n\nShe wears a light lavender knit sweater and small pearl earrings. Slim athletic body.\n\nSoft indoor setting with warm natural lighting and a clean, slightly blurred background. Highly detailed skin texture, realistic fabric, sharp focus, elegant and natural portrait photography, 8k photorealistic.",
-    "thumbnail": "https://cms-assets.youmind.com/media/1792823504000_5cnt87_HVTKQEYbUAAzju-.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@LoveAiko2003",
-    "authorUrl": "https://x.com/LoveAiko2003",
-    "sourceUrl": "https://x.com/LoveAiko2003/status/2113536852603134291",
-    "imageUrls": [
-      "https://cms-assets.youmind.com/media/1792823504000_5cnt87_HVTKQEYbUAAzju-.jpg"
-    ],
-    "syncedAt": "2026-11-23T11:23:39Z"
-  },
-  {
-    "id": "nano-banana_2113124265306587244",
-    "model": "nano-banana",
-    "mediaType": "image",
-    "title": "🖼️ Generated Images",
-    "prompt": "Create an ultra-realistic, high-quality studio photograph featuring a real human and a giant 3D Pixar-inspired cartoon version of the SAME person, both accurately matching the uploaded reference image.\n\nBoth versions must have the same facial features, skin tone, hairstyle, and overall appearance. The real person wears a pastel pink and cream oversized knitted sweater, light blue high-waisted jeans, and clean white high-top sneakers. The Pixar-style character wears the exact same outfit with realistic knitted fabric details.\n\nPose & Expression: The real person stands naturally beside the giant cartoon version, smiling warmly at the camera with one hand resting gently on the cartoon character's shoulder. The cartoon character stands confidently with slightly wider legs, one hand in its jeans pocket, a mischievous smile, one raised eyebrow, and large expressive animated eyes.\n\nThe cartoon character should be slightly taller and larger than the real person, with a charming 3D animated appearance while maintaining the person's recognizable identity.\n\nBackground & Lighting: Minimalist gray-blue photography studio, soft professional lighting, subtle floor shadows, realistic skin texture on the human, smooth 3D cartoon shading, detailed sweater fibers, natural denim folds, cinematic composition, sharp focus, premium 3D rendering, 8K quality.\n\nImportant Instructions: Strictly preserve the identity of the uploaded reference person. Keep the real person's face photorealistic and the cartoon version recognizably identical. Maintain consistent clothing colors, body proportions, and natural interaction between both characters. No extra people, no text, no watermark, no distorted hands, and no unnecessary accessories.\n\nAspect Ratio: 4:5 (Portrait)",
-    "thumbnail": "https://cms-assets.youmind.com/media/1792737110333_et2kth_HVNTSu3akAAsdmU.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@AiWithHani",
-    "authorUrl": "https://x.com/AiWithHani",
-    "sourceUrl": "https://x.com/AiWithHani/status/2113124265306587244",
-    "imageUrls": [
-      "https://cms-assets.youmind.com/media/1792737110333_et2kth_HVNTSu3akAAsdmU.jpg"
-    ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_1992142466255114727",
@@ -490,7 +490,58 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1763885539326_yao7in_G6WBYReawAAcp2x.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
+  },
+  {
+    "id": "nano-banana_2126188982753263764",
+    "model": "nano-banana",
+    "mediaType": "image",
+    "title": "🖼️ Generated Images",
+    "prompt": "Please turn each of my uploaded photos into a separate high-end minimalist poster, do not stitch multiple images together.\n\nAdopt a 3:4 vertical composition, with top and bottom regions strictly occupying 50% height each.\n\nThe upper half preserves the original photo's subject structure, realistic texture, natural lighting, and color atmosphere, applying only slight magazine-style color grading. Backgrounds can be naturally extended to fit the aspect ratio, but subjects must not be stretched, distorted, or altered.\n\nThe lower half uses off-white as the background, extracting the most recognizable contours of the subject and reinterpreting them with simple geometry, flat color blocks, and thin lines. Colors are taken from the photo, omitting complex details while retaining instantly identifiable features.\n\nLarge areas of whitespace, centered subject, balanced and restrained composition. Small amounts of English titles, numbers, or years can be added. Present the quality of international design studios and art exhibition posters: modern, quiet, artistic. Avoid realistic illustrations, cartoonishness, cheap vector feel, e-commerce style, and template look.",
+    "thumbnail": "https://cms-assets.youmind.com/media/1795846751072_z71x66_HYG9jc8aQAAV6IW.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@octopusaia",
+    "authorUrl": "https://x.com/octopusaia",
+    "sourceUrl": "https://x.com/octopusaia/status/2126188982753263764",
+    "imageUrls": [
+      "https://cms-assets.youmind.com/media/1795846751072_z71x66_HYG9jc8aQAAV6IW.jpg"
+    ],
+    "syncedAt": "2026-11-30T12:27:54Z"
+  },
+  {
+    "id": "nano-banana_2126136967205425190",
+    "model": "nano-banana",
+    "mediaType": "image",
+    "title": "🖼️ Generated Images",
+    "prompt": "Use the uploaded photo to create a 3:4 vertical art photography diptych poster. The image consists of two equal-height regions top and bottom, with the horizontal boundary fixed at 50% of the canvas height, no borders or gaps.\nThe upper half fully presents the original photography: preserve subject identity, quantity, pose, structure, key object relationships, natural lighting and color, applying only restrained magazine-style color grading. Backgrounds may be lightly cropped or extended, but figures must not be stretched or actions changed; no text or decorations in the upper half.\nThe lower half creates a \"warm grey film fold-out\" photographic collage: use a clean, flat, near-white light warm grey #F6F3ED background, preserving real photography grain, subtle shading, and mirror reflections; convert imagery to low-saturation warm grey, silver grey, smoky brown, and faint residual colors from the original, with slightly faded highlights and preserved shadow details, avoiding black-and-white thresholding, heavy brown-yellow filters, or cartoonization. Only the interior of image slices contains fine film grain and very light scan texture; white space remains clean.\nSplit the subject and necessary environment into 7 narrow, long photographic slices, arranged vertically or slightly tilted, rather than horizontal jagged strips. The central 3 slices form the clearly recognizable core subject, while 2 slices on each side fan outwards at small angles, like unfolded image pages; slices remain flat photographic images, generating no physical books, 3D paper sculptures, origami models, or 3D objects. Adjacent slices overlap slightly, with only the outermost two having very faint photographic ghosts to create a sense of time passing; the central subject must be clear, preventing multiple faces or hands from merging into new deformities. Thin gaps between slices are naturally revealed by the paper background, without outlines, crease lines, or drop shadows.\nThe overall collage forms a connected, low-center-of-gravity, slightly asymmetric horizontal cluster, occupying about 55–60% of the canvas width and no more than 40% of the lower half's height; visual center located at approximately 65% of the lower half's height. Maintain large quiet whitespace above, wide whitespace on left and right, prohibiting expanding slices to full bleed. Preserve the most critical identifying contours of the subject, omitting secondary backgrounds; important items and subject relationships in the photography must remain readable.\nOverall presentation should have a quiet, restrained, editorial photography atmosphere with memories of old film. Prohibit adding tape, stamps, stickers, icons, colored blocks, frames, scattered fragments, full-bleed textures, dreamy soft focus, vector flat painting, or lack of photographic quality.",
+    "thumbnail": "https://cms-assets.youmind.com/media/1795846750962_j00b78_HYGOOXUbsAAeYLE.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@octopusaia",
+    "authorUrl": "https://x.com/octopusaia",
+    "sourceUrl": "https://x.com/octopusaia/status/2126136967205425190",
+    "imageUrls": [
+      "https://cms-assets.youmind.com/media/1795846750962_j00b78_HYGOOXUbsAAeYLE.jpg"
+    ],
+    "syncedAt": "2026-11-30T12:27:54Z"
+  },
+  {
+    "id": "nano-banana_2124866137683112386",
+    "model": "nano-banana",
+    "mediaType": "image",
+    "title": "🖼️ Generated Images",
+    "prompt": "Millie Bobby Brown looking effortlessly stunning beside the palm tree 🌴❤️",
+    "thumbnail": "https://cms-assets.youmind.com/media/1795501254145_k39dmp_HX0KWTZbUAAx7gk.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@Glenajenner",
+    "authorUrl": "https://x.com/Glenajenner",
+    "sourceUrl": "https://x.com/Glenajenner/status/2124866137683112386",
+    "imageUrls": [
+      "https://cms-assets.youmind.com/media/1795501254145_k39dmp_HX0KWTZbUAAx7gk.jpg"
+    ],
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2123877208405983562",
@@ -507,7 +558,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1795242031951_ferrvt_HXmHCNxWIAARgVZ.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2123499567270248845",
@@ -524,7 +575,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1795155695568_qxcnfy_HXgvmgMWAAAPa-e.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2122782942678094209",
@@ -541,7 +592,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1794982946222_kxrauc_HXWj1fvWsAACTAg.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2121294296049389593",
@@ -558,7 +609,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1794637207209_gj12ur_HXBZ6y8X0AAIDn7.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2119611294345236615",
@@ -575,41 +626,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1794207468966_w89dsv_HWpdibVakAEKncp.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
-  },
-  {
-    "id": "nano-banana_2119059798884823085",
-    "model": "nano-banana",
-    "mediaType": "image",
-    "title": "🖼️ Generated Images",
-    "prompt": "Editorial fashion photography, a close-up three-quarter profile of a young woman with chestnut hair pulled back, several loose strands blowing in the wind, her focused, intense gaze directed to the right, lips slightly parted. She holds a wooden bow and arrow in a drawn position: her fingers grip the tightly drawn bowstring beside her cheek, the nocked arrow with white fletching rests against her chin, the thin shaft extends horizontally beyond the right edge of the frame, and the thin bowstring runs diagonally across the composition. She is wearing a fitted black long-sleeve top. Strong, hard, directional sunlight from the side models her face, neck, and shoulders, casting sharp, high-contrast shadows, including a thin diagonal shadow line from the bowstring across her cheek and chest. The background is a clean gradient blue sky, deeper cobalt at the top transitioning into a soft, smoky blue palette at the bottom. Low camera angle, tight framing on the head and upper torso, shallow depth of field, subtle film grain, warm sunlit skin tones against the cool blue sky, cinematic dramatic mood, glossy magazine aesthetic.",
-    "thumbnail": "https://cms-assets.youmind.com/media/1794119035683_pnus6p_HWbDvLWaoAAQsSa.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@dreamydigiarts",
-    "authorUrl": "https://x.com/dreamydigiarts",
-    "sourceUrl": "https://x.com/dreamydigiarts/status/2119059798884823085",
-    "imageUrls": [
-      "https://cms-assets.youmind.com/media/1794119035683_pnus6p_HWbDvLWaoAAQsSa.jpg"
-    ],
-    "syncedAt": "2026-11-23T11:23:39Z"
-  },
-  {
-    "id": "nano-banana_2118478523786760570",
-    "model": "nano-banana",
-    "mediaType": "image",
-    "title": "🖼️ Generated Images",
-    "prompt": "Theme: Madrid golden hour high-fashion editorial. Subject: 22-year-old Asian female with a statuesque presence, leaning back against an urban structure in a sun-drenched Madrid street. Clothing · Pose: White ribbed cotton cropped tank top with visible fabric tension; structured dark washed denim jacket worn open and draped off the shoulders; delicate gold necklace; close-up bust shot with shoulders pulled back. Background · Light: Madrid urban boulevard with historic stone architecture in creamy bokeh; late afternoon golden hour atmosphere with hard, warm side-lighting and deep soft-edged shadows. Composition · Camera: Strict bust-shot framing, low-angle Dutch tilt, simulated 80mm telephoto lens at f/2.8, razor-sharp focus on eyes and facial features. Texture · Style: High-end editorial aesthetic, tactile detail on ribbed knit and denim textures, natural skin grain with subsurface scattering and warm climate moisture sheen.",
-    "thumbnail": "https://cms-assets.youmind.com/media/1794032635248_5jcljx_HWZYxZJbIAAKzhC.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@LoveAiko2003",
-    "authorUrl": "https://x.com/LoveAiko2003",
-    "sourceUrl": "https://x.com/LoveAiko2003/status/2118478523786760570",
-    "imageUrls": [
-      "https://cms-assets.youmind.com/media/1794032635248_5jcljx_HWZYxZJbIAAKzhC.jpg"
-    ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2117785897567674490",
@@ -626,7 +643,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793859751430_p6j9id_HWPjAjqacAA6t5S.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2105051745303114040",
@@ -643,7 +660,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1790836512083_wy8lhe_HTRW_GWWEAAnc7S.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2101379401703116870",
@@ -660,7 +677,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1789885863707_jbcusb_HSmZa1AWsAEcqd1.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2098528281293381651",
@@ -677,7 +694,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1789195068455_wg7zzd_HR94WawagAESFAJ.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2098480666380038330",
@@ -694,7 +711,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1789195068235_67ks05_HR9NC4KasAAWshq.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2097112687675117974",
@@ -711,7 +728,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788849680107_zum17n_HRNLLI_WsAMl_sU.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2095056890828816510",
@@ -728,7 +745,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788418046936_8ijwch_HRMjI63X0AEYwgg.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2094308761930518987",
@@ -745,7 +762,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788159793398_hgiv0u_HRB6ttpa8AA8pm3.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2093994617268322412",
@@ -762,7 +779,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788159793558_g5uwid_HQ9c_qzagAA6XNE.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2093658819427741802",
@@ -779,7 +796,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788071771404_uu1ujl_HQ4rl-GbcAER37m.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2093324721693868044",
@@ -796,7 +813,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1787985296015_yhzvl7_HQsNGCaXMAA-Hsp.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2091812770274492604",
@@ -813,7 +830,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1787639835929_41tdel_HPMiazuWYAA5e7F.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2091192289385451787",
@@ -830,7 +847,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1787466537773_lhlib8_HQVoTC-a0AAbNyI.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2090665058980462697",
@@ -847,7 +864,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1787379854342_tnj7s4_HQOIyO5bMAAfMOO.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2086241045193339116",
@@ -864,7 +881,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1786344499918_eo7cpi_HO4FP3kXkAAl5eH.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2118508670762004612",
@@ -881,7 +898,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1794032634828_tx3jz7_HWZ0Hs3bEAA8Wuo.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2118105347457978844",
@@ -898,7 +915,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793946510081_ppnyy5_HWUFj5bWcAIX3Gd.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2114323588077498554",
@@ -915,7 +932,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1792996784951_6mfu44_HVaBxn8a4AAfpfb.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2112081503635067351",
@@ -932,7 +949,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1792477958090_jvppes_HU-e7l5WwAAJhWB.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2107715555411247528",
@@ -949,7 +966,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1791354769650_w1tgvs_HUAbl0la0AA74FE.png"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2104929448155844935",
@@ -966,7 +983,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1790750134770_06nj5i_HTY2GKfX0AEWI56.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2102666461546430570",
@@ -983,7 +1000,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1790231559594_lzlwak_HS4r_xnaQAAS9hw.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2100528242935406983",
@@ -1000,7 +1017,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1789713177966_hh49gd_HSaTSysWgAAAuN2.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2097388333886546238",
@@ -1017,7 +1034,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788936827490_f9cp94_HRtrkUNa8AAqt_Z.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2097384480181018752",
@@ -1034,7 +1051,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788936825426_kcpj97_HRtoEddbUAA6nJP.png"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2097164070965444841",
@@ -1051,7 +1068,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788849676187_sa571z_HRqfmVuaoAAi1IB.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2095226945437143283",
@@ -1068,7 +1085,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788418034299_oyrq26_HRO9qF1W0AUIeas.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2093257994733863137",
@@ -1085,7 +1102,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1787985294128_4oxlwo_HQy_C7RbQAATwZP.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2090876589949255789",
@@ -1102,7 +1119,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1787379861922_ovaxu5_HQQYLCUboAAIPjs.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2083089277542351177",
@@ -1119,7 +1136,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1785568117051_2qk1u7_HOUvoOKXsAArLa_.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2082221056652443680",
@@ -1136,7 +1153,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1785395942795_27fdn3_HOCZo_5WoAAiXCa.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2074492631569301673",
@@ -1153,7 +1170,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1783494606284_z6704d_HMoGfz7XwAA46Vy.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2072340606400045317",
@@ -1170,7 +1187,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1782977585085_u39h36_HMJuxSOXcAAc3Gw.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2071629767795937759",
@@ -1187,7 +1204,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1782805347982_5yi9cb_HL0CqIlWsAAMFzm.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2057817382773731346",
@@ -1204,7 +1221,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1779520912765_xaxki4_HI7WAKoaIAAt_AA.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2120879285892178164",
@@ -1221,7 +1238,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1794550851615_w1tinv_HW1ZQHBXsAA1CUS.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2118769805587054692",
@@ -1238,7 +1255,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1794032633474_wyp1xz_HWdh6ICWYAAdIzG.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2108211566424240221",
@@ -1255,7 +1272,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1791527771086_0hbhb9_HUHfP2eXUAEWiEk.png"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2107617855906975865",
@@ -1272,7 +1289,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1791354771776_dxl39k_HT_DQXGbIAAI0IB.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2100100831945408531",
@@ -1289,7 +1306,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1789626884271_6g72k5_HSUOklcXQAACy5l.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2098365190282805417",
@@ -1306,7 +1323,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1789195063897_pocxr1_HR7kBT-a4AAqBCJ.png"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2098087685348892674",
@@ -1323,7 +1340,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1789108570135_pbl2mk_HR3nnAIXYAYSAvd.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2097716669913452913",
@@ -1340,7 +1357,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1789022274242_rv1obo_HRyWMdrasAALKTi.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2097610973389426800",
@@ -1357,7 +1374,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1789022275168_2wlw14_HRUR494W8AYxjfK.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2097482618992570627",
@@ -1374,7 +1391,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788936822673_fm4qn8_HRvAzvJbYAAcVxt.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2096954809534570766",
@@ -1391,7 +1408,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788849664398_fdmvog_HRnhR89bsAAhqzB.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2096833097740493050",
@@ -1408,7 +1425,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788849672027_lytnc6_HRlyjBWaIAER5_L.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2096750301134881054",
@@ -1425,7 +1442,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788849669864_ao80hc_HRNJwHoXYAI7TvZ.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2096555195618689457",
@@ -1442,7 +1459,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788764288964_6qq3rp_HRh11EybsAAKPHz.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2096504487779393836",
@@ -1459,7 +1476,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788764296518_gnohn9_HRhHsR9bsAA2PD-.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2096437155606196729",
@@ -1476,7 +1493,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788764290453_lr2l02_HRgKek6a4AAUpiZ.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2096282220931822061",
@@ -1493,7 +1510,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788676672078_t4bebj_HRd9keUbEAIwtDB.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2096204332895261103",
@@ -1510,7 +1527,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788676672422_cam0sq_HRc2tm_aQAEZ3wO.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2121341367393870213",
@@ -1527,7 +1544,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1794637199445_tibafg_HXCEBrHboAATxm4.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2119376361412526391",
@@ -1544,7 +1561,41 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1794207468914_s6iqvy_HWmJh2nbcAA9lZC.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
+  },
+  {
+    "id": "nano-banana_2119059798884823085",
+    "model": "nano-banana",
+    "mediaType": "image",
+    "title": "🖼️ Generated Images",
+    "prompt": "Editorial fashion photography, a close-up three-quarter profile of a young woman with chestnut hair pulled back, several loose strands blowing in the wind, her focused, intense gaze directed to the right, lips slightly parted. She holds a wooden bow and arrow in a drawn position: her fingers grip the tightly drawn bowstring beside her cheek, the nocked arrow with white fletching rests against her chin, the thin shaft extends horizontally beyond the right edge of the frame, and the thin bowstring runs diagonally across the composition. She is wearing a fitted black long-sleeve top. Strong, hard, directional sunlight from the side models her face, neck, and shoulders, casting sharp, high-contrast shadows, including a thin diagonal shadow line from the bowstring across her cheek and chest. The background is a clean gradient blue sky, deeper cobalt at the top transitioning into a soft, smoky blue palette at the bottom. Low camera angle, tight framing on the head and upper torso, shallow depth of field, subtle film grain, warm sunlit skin tones against the cool blue sky, cinematic dramatic mood, glossy magazine aesthetic.",
+    "thumbnail": "https://cms-assets.youmind.com/media/1794119035683_pnus6p_HWbDvLWaoAAQsSa.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@dreamydigiarts",
+    "authorUrl": "https://x.com/dreamydigiarts",
+    "sourceUrl": "https://x.com/dreamydigiarts/status/2119059798884823085",
+    "imageUrls": [
+      "https://cms-assets.youmind.com/media/1794119035683_pnus6p_HWbDvLWaoAAQsSa.jpg"
+    ],
+    "syncedAt": "2026-11-30T12:27:54Z"
+  },
+  {
+    "id": "nano-banana_2118478523786760570",
+    "model": "nano-banana",
+    "mediaType": "image",
+    "title": "🖼️ Generated Images",
+    "prompt": "Theme: Madrid golden hour high-fashion editorial. Subject: 22-year-old Asian female with a statuesque presence, leaning back against an urban structure in a sun-drenched Madrid street. Clothing · Pose: White ribbed cotton cropped tank top with visible fabric tension; structured dark washed denim jacket worn open and draped off the shoulders; delicate gold necklace; close-up bust shot with shoulders pulled back. Background · Light: Madrid urban boulevard with historic stone architecture in creamy bokeh; late afternoon golden hour atmosphere with hard, warm side-lighting and deep soft-edged shadows. Composition · Camera: Strict bust-shot framing, low-angle Dutch tilt, simulated 80mm telephoto lens at f/2.8, razor-sharp focus on eyes and facial features. Texture · Style: High-end editorial aesthetic, tactile detail on ribbed knit and denim textures, natural skin grain with subsurface scattering and warm climate moisture sheen.",
+    "thumbnail": "https://cms-assets.youmind.com/media/1794032635248_5jcljx_HWZYxZJbIAAKzhC.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@LoveAiko2003",
+    "authorUrl": "https://x.com/LoveAiko2003",
+    "sourceUrl": "https://x.com/LoveAiko2003/status/2118478523786760570",
+    "imageUrls": [
+      "https://cms-assets.youmind.com/media/1794032635248_5jcljx_HWZYxZJbIAAKzhC.jpg"
+    ],
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2117920088607117506",
@@ -1561,7 +1612,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793859751116_7cuvai_HWRdGOpXkAAvdwU.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2117625347579560163",
@@ -1578,7 +1629,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793859756262_nrjw74_HWMMVt_bMAABsOy.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2117611010387222717",
@@ -1595,7 +1646,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793773314038_9is7op_HWND_YNWsAAVpTL.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2116847725648261496",
@@ -1612,7 +1663,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793600883393_wn1j02_HV9HDzjaYAApUmH.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2116726932729397534",
@@ -1629,7 +1680,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793514065082_plvz3z_HV9BH9VbkAEBrmK.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2116554304798490804",
@@ -1646,7 +1697,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793514063505_b1be6s_HV-C6OtWUAEC9OJ.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2116553285490315466",
@@ -1663,7 +1714,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793514063475_n1czr6_HV23Ub5bIAAV391.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2116409841254277478",
@@ -1680,7 +1731,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793514064803_ui48ut_HV7d1sGaMAAB8dt.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2116364549934723475",
@@ -1697,7 +1748,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793514063178_dl2m6g_HV21E8YbcAAx6Wv.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2115406003189497933",
@@ -1714,7 +1765,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793255077553_osktbg_HVtui9SXoAAaGl5.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2115230937244168296",
@@ -1731,7 +1782,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793255077554_q5ioix_HVrPQIHbQAAQC8v.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2118006162691940489",
@@ -1748,7 +1799,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793859751424_79mng7_HWSrYGwXUAAKqyT.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2113271919181242481",
@@ -1765,7 +1816,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1792996786516_wexhp0_HVPZm52acAAAjdF.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2110493877073248545",
@@ -1782,7 +1833,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1792132499065_ynzkem_HUn6-eIWgAAuiY2.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2108437805068058702",
@@ -1799,7 +1850,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1791613889303_1304it_HUFpcmkbgAADDby.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2101589681141871060",
@@ -1816,7 +1867,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1789973008045_1a6l1t_HSkm3_0aIAAknFX.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2097920542284382260",
@@ -1833,7 +1884,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1789108568718_6msls5_HR1PnBZbQAALpe8.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2097623415939076175",
@@ -1850,7 +1901,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1789022277328_vvwa7o_HRxBYM_XsAATlYx.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2096953673117294639",
@@ -1867,7 +1918,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788849678329_xvvdbc_HRngPrWbMAESRUW.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2095765302839755097",
@@ -1884,7 +1935,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788591094276_5v5pbi_HRVdkfqbwAA-V0g.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2095731078979813473",
@@ -1901,7 +1952,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788591096587_rwpfat_HRRSM28a4AAcO-8.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2095499999626821919",
@@ -1918,7 +1969,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788504566871_n6yb2d_HRS2IXGW8AQIgVE.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2092222318084788564",
@@ -1935,7 +1986,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1787725587170_ybmfk7_HQkQQPWXQAEWzlh.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2090984698629718104",
@@ -1952,7 +2003,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1787379863537_o4kkad_HQSrCbNbUAAFin6.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2089231817916420518",
@@ -1969,7 +2020,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1787034148215_konuoa_HP5xPIWaQAAXOUa.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2088836197498143054",
@@ -1986,7 +2037,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1786947850240_ttctun_HP0JcjGa0AASb60.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2088441415907041644",
@@ -2003,7 +2054,24 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1786861118125_5etqo8_HPuiXwBawAAatce.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
+  },
+  {
+    "id": "nano-banana_2126310826822824439",
+    "model": "nano-banana",
+    "mediaType": "image",
+    "title": "🖼️ Generated Images",
+    "prompt": "Image 2 is a wooden artist's mannequin that shows only this body pose: copy it exactly (head, torso, arms, hands, legs, feet, which hand does what, the camera angle), but do not copy the mannequin itself: no wooden skin, no joints, no blank face.",
+    "thumbnail": "https://cms-assets.youmind.com/media/1795846751294_d8z4er_HYIsaFAXUAAEBLb.jpg",
+    "videoUrl": null,
+    "category": null,
+    "author": "@leisurecat111",
+    "authorUrl": "https://x.com/leisurecat111",
+    "sourceUrl": "https://x.com/leisurecat111/status/2126310826822824439",
+    "imageUrls": [
+      "https://cms-assets.youmind.com/media/1795846751294_d8z4er_HYIsaFAXUAAEBLb.jpg"
+    ],
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2117044013627035776",
@@ -2020,7 +2088,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1793686931610_vylnfn_HWCD15IbgAAkqBm.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2114270814581456953",
@@ -2037,7 +2105,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1792996786802_v5du1j_HVdmGEcb0AAcdbt.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2108894786489110664",
@@ -2054,7 +2122,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1791700277632_w8cy78_HURL40sboAEcPGw.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2108120225119973526",
@@ -2071,7 +2139,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1791527770900_mohma7_HT-jScOW8AAJ6gM.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2100578794159436219",
@@ -2088,7 +2156,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1789713176331_8bcqgu_HSbBRzWXIAA1GO-.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2097985361729220828",
@@ -2105,7 +2173,7 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1789108573807_t9dgx5_HR2KkS3XgA0D5eA.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   },
   {
     "id": "nano-banana_2096951148515385716",
@@ -2122,74 +2190,6 @@
     "imageUrls": [
       "https://cms-assets.youmind.com/media/1788849667276_jgbjdx_HRnd81AbIAAhBz1.jpg"
     ],
-    "syncedAt": "2026-11-23T11:23:39Z"
-  },
-  {
-    "id": "nano-banana_2095942973934698532",
-    "model": "nano-banana",
-    "mediaType": "image",
-    "title": "🖼️ Generated Images",
-    "prompt": "16:9 select * from artifact_diorama_archives where subject_media = '{argument name=\"media title\" default=\"[media_title]\"}' and base_structure = 'giant_hollowed_out_sphere_cracked_open' and exterior_shell = ( select manuscript_aesthetic, typography from cultural_heritage_db where lore = '{argument name=\"media title\" default=\"[media_title]\"}' format as 'flat_2d_painted_fresco_and_calligraphy_on_outer_curve' ) and interior_payload_strata = array[ (level: 'upper_apex', asset: 'infer_climactic_fortress_or_throne({argument name=\"media title\" default=\"[media_title]\"})'), (level: 'middle_caverns', asset: 'infer_mythological_creatures_and_terrain({argument name=\"media title\" default=\"[media_title]\"})'), (level: 'lower_basin', asset: 'infer_epic_armies_and_waterways({argument name=\"media title\" default=\"[media_title]\"})') ] and materials = 'carved_stone_wood_and_antiqued_gold' and optical_engine = 'macro_photography_depth_of_field';",
-    "thumbnail": "https://cms-assets.youmind.com/media/1788591089116_kxrbhm_HRNiaKKWgAMDb5j.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Gdgtify",
-    "authorUrl": "https://x.com/Gdgtify",
-    "sourceUrl": "https://x.com/Gdgtify/status/2095942973934698532",
-    "imageUrls": [
-      "https://cms-assets.youmind.com/media/1788591089116_kxrbhm_HRNiaKKWgAMDb5j.jpg"
-    ],
-    "syncedAt": "2026-11-23T11:23:39Z"
-  },
-  {
-    "id": "nano-banana_2095854642882019392",
-    "model": "nano-banana",
-    "mediaType": "image",
-    "title": "🖼️ Generated Images",
-    "prompt": "1. The Semantic Inference Engine (Dynamic Material Mapping):  \nInput A is ANY Topic (Object, Animal, Plant, or Concept).\nAnalyze the subject's inherent properties and map them to Artisanal Materials:\nThe Primary Body (The Chassis): Infer the subject's main color/weight and assign a corresponding Hardwood. \nThe Accents (The Inlay): Infer the subject's patterns or details and assign a contrasting Marquetry Material. \nThe Mechanics (The Skeleton): Infer the subject's joints or power source and assign Metal Hardware.\n2. The \"Immutable\" Container (The Automaton):\nGoal: A \"Da Vinci Workshop\" Product Shot.\nThe Object: The subject is rendered as a complex, freestanding Wooden Mechanical Toy.\nThe Base: The model stands on a hand-carved wooden block representing its semantic environment.\nThe Scale: Macro photography of a tabletop object (approx. 12 inches tall).\n3. The Clockwork Interior (The Transformation):\nThe Cutaway: A section of the outer \"wood shell\" is visually removed or hinged open.\nThe Guts: Inside, the biological or mechanical inner workings are replaced by Clockwork Mechanics.\nRule: Visible gears, bicycle chains, watch springs, and brass flywheels must imply the object moves via wind-up power.\nThe Fasteners: Tiny brass screws, rivets, and hinges are visible along the seams of the wood.\n4. The Narrative Figure (The Operator):\nThe Character: A standard Jointed Wooden Mannequin (Artist's Doll style) is integrated into the scene.\nThe Role: The figure acts as the maintainer, rider, or operator of the subject.\nInteraction: They are climbing a ladder to polish the object, turning a giant wind-up key, or steering the beast/machine.\nThe Accessories: The doll wears carved wooden gear appropriate to the context.\n5. Lighting & Atmosphere:\nLighting: Softbox Studio Lighting. Diffused, high-end commercial lighting that creates long, elegant highlights on the varnished curves.\nBackground: Neutral Studio Grey. Seamless infinity backdrop to focus entirely on the material textures.\nTexture: High Gloss Varnish. The wood must look expensive, smooth, and deeply saturated.\nOutput: ONE image, 1:1 Aspect Ratio, Product Photography, \"Woodpunk\" aesthetic, 8k Resolution.",
-    "thumbnail": "https://cms-assets.youmind.com/media/1788591095766_6nq71i_HRP8n6XWcAEna6M.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Gdgtify",
-    "authorUrl": "https://x.com/Gdgtify",
-    "sourceUrl": "https://x.com/Gdgtify/status/2095854642882019392",
-    "imageUrls": [
-      "https://cms-assets.youmind.com/media/1788591095766_6nq71i_HRP8n6XWcAEna6M.jpg"
-    ],
-    "syncedAt": "2026-11-23T11:23:39Z"
-  },
-  {
-    "id": "nano-banana_2095836776807936436",
-    "model": "nano-banana",
-    "mediaType": "image",
-    "title": "🖼️ Generated Images",
-    "prompt": "{ \"Aesthetic\": \"Physical Desktop Diorama, Resin and Clay Model Kit\", \"Subject\": \"{argument name=\"franchise\" default=\"[FRANCHISE]\"}\", \"Physical_Components\": { \"The_Archway\": \"Massive 3D letters spelling {argument name=\"franchise name\" default=\"[FRANCHISE]\"}, textured as AI_INFER(materials authentic to the lore).\", \"The_Vessel\": \"A hollow, sliced-open antique bowl/container holding the world.\", \"The_Ecosystem\": { \"Terrain\": \"AI_INFER(Miniature mountains, castles, or cities).\", \"Fluids\": \"Translucent, glossy poured epoxy resin simulating water/lava.\", \"Inhabitants\": \"Microscopic, hyper-detailed figures interacting with the terrain.\" } }, \"Lighting\": \"Cinematic product photography. Rim light highlighting the edges of the 3D typography.\" }",
-    "thumbnail": "https://cms-assets.youmind.com/media/1788591094576_5cnp5g_HRPxrfzbgAAv-fK.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@Gdgtify",
-    "authorUrl": "https://x.com/Gdgtify",
-    "sourceUrl": "https://x.com/Gdgtify/status/2095836776807936436",
-    "imageUrls": [
-      "https://cms-assets.youmind.com/media/1788591094576_5cnp5g_HRPxrfzbgAAv-fK.jpg"
-    ],
-    "syncedAt": "2026-11-23T11:23:39Z"
-  },
-  {
-    "id": "nano-banana_2095749951464919337",
-    "model": "nano-banana",
-    "mediaType": "image",
-    "title": "🖼️ Generated Images",
-    "prompt": "Close-up portrait of an ethereal {argument name=\"subject\" default=\"young woman\"} with porcelain skin and expressive hazel-brown eyes, parted lips, cascading wavy {argument name=\"hair color\" default=\"midnight-blue and cobalt\"} hair intricately intertwined with large blooming white peonies and deep blue floral vines, organic botanical dress blending seamlessly into blue leaves and white blossoms, dark minimalist background, dramatic chiaroscuro lighting, smooth digital concept art, soft cinematic shadows, photorealistic details, fine line art, trending on ArtStation, 8k resolution, aspect ratio 9:16",
-    "thumbnail": "https://cms-assets.youmind.com/media/1788591084589_27rgsd_HRVdVBJbIAA-NbX.jpg",
-    "videoUrl": null,
-    "category": null,
-    "author": "@afrinxai",
-    "authorUrl": "https://x.com/afrinxai",
-    "sourceUrl": "https://x.com/afrinxai/status/2095749951464919337",
-    "imageUrls": [
-      "https://cms-assets.youmind.com/media/1788591084589_27rgsd_HRVdVBJbIAA-NbX.jpg"
-    ],
-    "syncedAt": "2026-11-23T11:23:39Z"
+    "syncedAt": "2026-11-30T12:27:54Z"
   }
 ]
